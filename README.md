@@ -1,4 +1,4 @@
-# eng-to-psl
+# Ishaarat
 
 A small backend service that takes an **English sentence** and returns its **Pakistan Sign
 Language (PSL) gloss**: the sequence of signs in PSL order, written in the uppercase
