@@ -1,0 +1,109 @@
+# Challenge set: English sentences grouped by linguistic phenomenon.
+#
+# STATUS: DRAFT SPECIFICATION — NOT SIGNER-VALIDATED.
+# Expected glosses were written by hand from the cited grammar descriptions, *before*
+# looking at system output. They test whether the implementation follows the documented
+# rules; they are NOT evidence that the output is correct PSL. Replace/extend with
+# glosses produced by Deaf PSL signers (see docs/evaluation.md) before reporting quality.
+#
+# `expected` lists every acceptable gloss. `oov: lemma` conventions apply.
+version: "0.1.0-draft"
+status: unvalidated
+items:
+  # --- word order: participants before predicate --------------------------------
+  - {id: order-01, phenomenon: word_order, en: "I am deaf.", expected: ["IX-1 DEAF"], source: "Z2000 p.88 (I DEAF)"}
+  - {id: order-02, phenomenon: word_order, en: "The boy eats an apple.", expected: ["BOY APPLE EAT"], source: "Z2004neg §3.2"}
+  - {id: order-03, phenomenon: word_order, en: "I go to school.", expected: ["IX-1 SCHOOL GO"], source: "Z2000 p.89 (I CLUB GO)"}
+  - {id: order-04, phenomenon: word_order, en: "The girl reads a book.", expected: ["GIRL BOOK READ"], source: "Z2004neg §3.2"}
+  - {id: order-05, phenomenon: word_order, en: "My friend lives in Lahore.", expected: ["IX-1 FRIEND LAHORE LIVE"], source: "Z2000 p.89"}
+
+  # --- no copula; predicate adjectives/nouns clause-final --------------------------
+  - {id: pred-01, phenomenon: copula, en: "The book is interesting.", expected: ["BOOK INTERESTING", "BOOK IX INTERESTING"], source: "Z2004q ex.5"}
+  - {id: pred-02, phenomenon: copula, en: "Deaf people are good.", expected: ["DEAF PEOPLE GOOD", "DEAF GOOD"], source: "Z2000 ex.82"}
+  - {id: pred-03, phenomenon: copula, en: "My brother is a teacher.", expected: ["IX-1 BROTHER TEACHER"], source: "Z2004q ex.2 (no copula)"}
+  - {id: pred-04, phenomenon: copula, en: "The book is on the table.", expected: ["BOOK TABLE"], source: "Z2000 §3.2 (no prepositions)"}
+
+  # --- noun phrase: modifier before head -----------------------------------------
+  - {id: np-01, phenomenon: np_order, en: "She has a red car.", expected: ["IX-3 RED CAR HAVE"], source: "Z2000 §4.1.4"}
+  - {id: np-02, phenomenon: np_order, en: "I saw a beautiful flower.", expected: ["BEFORE IX-1 BEAUTIFUL FLOWER SEE"], source: "Z2000 §4.1.4"}
+  - {id: np-03, phenomenon: np_order, en: "He is my brother.", expected: ["IX-3 IX-1 BROTHER"], source: "Z2000 §4.1.4 (I FATHER)"}
+  - {id: np-04, phenomenon: np_order, en: "Ali's book is new.", expected: ["A*L*I BOOK NEW"], source: "Z2000 §4.1.4"}
+  - {id: np-05, phenomenon: np_order, en: "I like this book.", expected: ["IX-1 BOOK IX LIKE", "IX-1 IX BOOK LIKE"], source: "Z2000 Table 9"}
+
+  # --- number: no plural, numerals/quantifiers after the noun ----------------------
+  - {id: num-01, phenomenon: number, en: "I have three books.", expected: ["IX-1 BOOK THREE HAVE"], source: "Z2000 ex.39/68 (DEAF TWO)"}
+  - {id: num-02, phenomenon: number, en: "Two boys came.", expected: ["BEFORE BOY TWO COME"], source: "Z2000 ex.39/68"}
+  - {id: num-03, phenomenon: number, en: "All the students came.", expected: ["BEFORE STUDENT ALL COME"], source: "Z2000 pp.90-91 (DEAF ALL)"}
+  - {id: num-04, phenomenon: number, en: "The cats are sleeping.", expected: ["CAT SLEEP"], source: "VV2007 (no plural marking)"}
+
+  # --- past: time frame first ------------------------------------------------------
+  - {id: past-01, phenomenon: tense_past, en: "I ate food.", expected: ["BEFORE IX-1 FOOD EAT", "IX-1 BEFORE FOOD EAT"], source: "Z2000 pp.91-92"}
+  - {id: past-02, phenomenon: tense_past, en: "She went home yesterday.", expected: ["YESTERDAY IX-3 HOUSE GO"], source: "Z2000 §4.1.2"}
+  - {id: past-03, phenomenon: tense_past, en: "I went to Karachi two years ago.", expected: ["TWO+YEAR BEFORE IX-1 K*A*R*A*C*H*I GO"], source: "Z2000 p.91 (TWO+YEAR BEFORE)"}
+  - {id: past-04, phenomenon: tense_past, en: "Last year I bought a car.", expected: ["LAST-YEAR IX-1 CAR BUY"], source: "Z2004q fn.1 (LAST-YEAR)"}
+
+  # --- future: time frame first ----------------------------------------------------
+  - {id: fut-01, phenomenon: tense_future, en: "I will go to Lahore.", expected: ["LATER IX-1 LAHORE GO"], source: "Z2000 §4.1.2"}
+  - {id: fut-02, phenomenon: tense_future, en: "We will meet tomorrow.", expected: ["TOMORROW IX-1-PL MEET"], source: "Z2000 §4.1.2"}
+  - {id: fut-03, phenomenon: tense_future, en: "I am going to eat.", expected: ["LATER IX-1 EAT"], source: "Z2000 §4.1.2"}
+
+  # --- progressive: no marker ------------------------------------------------------
+  - {id: prog-01, phenomenon: progressive, en: "I am eating food.", expected: ["IX-1 FOOD EAT"], source: "Z2000 §4.1.2-4.1.3"}
+  - {id: prog-02, phenomenon: progressive, en: "He was reading a book.", expected: ["BEFORE IX-3 BOOK READ"], source: "Z2000 §4.1.2"}
+
+  # --- completive: clause-final, not a tense --------------------------------------
+  - {id: compl-01, phenomenon: completive, en: "I have eaten.", expected: ["IX-1 EAT COMPLETE"], source: "Z2000 §3.3.1"}
+  - {id: compl-02, phenomenon: completive, en: "She has finished her work.", expected: ["IX-3 IX-3 WORK FINISH COMPLETE", "IX-3 WORK FINISH COMPLETE"], source: "Z2000 §3.3.1"}
+  - {id: compl-03, phenomenon: completive, en: "They had left.", expected: ["BEFORE IX-PL LEAVE COMPLETE"], source: "Z2000 §3.3.1"}
+
+  # --- negation: clause-final particle + headshake ---------------------------------
+  - {id: neg-01, phenomenon: negation, en: "I do not like tea.", expected: ["IX-1 TEA [neg LIKE NOT]"], source: "Z2004neg §3.2"}
+  - {id: neg-02, phenomenon: negation, en: "He did not come.", expected: ["BEFORE IX-3 [neg COME NOT]"], source: "Z2004neg §3.2"}
+  - {id: neg-03, phenomenon: negation, en: "She is not happy.", expected: ["IX-3 [neg HAPPY NOT]", "IX-3 [neg HAPPINESS NOT]"], note: "pk-hfad-1 labels the happy/happiness sign HAPPINESS", source: "Z2004neg ex.30 (CITY GOOD NEG)"}
+  - {id: neg-04, phenomenon: negation, en: "I was not eating food.", expected: ["BEFORE IX-1 FOOD [neg EAT NOT]"], source: "Z2004neg §3.2"}
+  - {id: neg-05, phenomenon: negation, en: "I have not eaten.", expected: ["IX-1 [neg EAT COMPLETE NOT]", "IX-1 [neg EAT NOT COMPLETE]"], source: "particle order undocumented", confidence: low}
+
+  # --- existential and its negation -----------------------------------------------
+  - {id: exist-01, phenomenon: existential, en: "There is no water.", expected: ["WATER [neg NOT]"], source: "Z2004neg §3; Z2000 p.95 (I TEA NAHI:N')"}
+  - {id: exist-02, phenomenon: existential, en: "I have no money.", expected: ["IX-1 MONEY [neg HAVE NOT]", "IX-1 MONEY [neg NOT]"], source: "Z2000 p.95"}
+  - {id: exist-03, phenomenon: existential, en: "There is a book.", expected: ["BOOK EXIST"], source: "Z2000 p.96 (HAI)"}
+
+  # --- imperatives ------------------------------------------------------------------
+  - {id: imp-01, phenomenon: imperative, en: "Don't eat.", expected: ["[neg EAT DON'T]"], source: "Z2000 §4.1.3 (NAHI:N'_KARO)"}
+  - {id: imp-02, phenomenon: imperative, en: "Don't beat me.", expected: ["IX-1 [neg BEAT DON'T]"], source: "Z2000 §4.1.3 (BEAT-1 NAHI:N'_KARO)"}
+  - {id: imp-03, phenomenon: imperative, en: "Go home.", expected: ["HOUSE GO"], source: "Z2000 p.89"}
+  - {id: imp-04, phenomenon: imperative, en: "Close the door.", expected: ["DOOR CLOSE"], source: "Z2000 p.95"}
+
+  # --- modals -----------------------------------------------------------------------
+  - {id: modal-01, phenomenon: modal, en: "You should study.", expected: ["IX-2 STUDY MUST"], source: "Z2000 p.95 (KARO)"}
+  - {id: modal-02, phenomenon: modal, en: "I have to go.", expected: ["IX-1 GO MUST"], source: "Z2000 p.95 (KARO)"}
+  - {id: modal-03, phenomenon: modal, en: "I can swim.", expected: ["IX-1 SWIM CAN"], source: "assumption", confidence: low}
+
+  # --- wh-questions: G-WH clause-final ----------------------------------------------
+  - {id: wh-01, phenomenon: wh_question, en: "What is your name?", expected: ["[whq IX-2 NAME G-WH]", "IX-2 [whq NAME G-WH]", "IX-2 NAME [whq G-WH]"], source: "Z2004q §5"}
+  - {id: wh-02, phenomenon: wh_question, en: "Where do you live?", expected: ["IX-2 [whq LIVE G-WH]"], source: "Z2000 p.115"}
+  - {id: wh-03, phenomenon: wh_question, en: "When will you come?", expected: ["LATER IX-2 [whq COME TIME+G-WH]", "IX-2 [whq COME TIME+G-WH]"], source: "Z2004q §5 (TIME+G-WH)"}
+  - {id: wh-04, phenomenon: wh_question, en: "Who ate the food?", expected: ["BEFORE FOOD [whq EAT FACE+G-WH]"], source: "Z2004q §5 (FACE+G-WH)"}
+  - {id: wh-05, phenomenon: wh_question, en: "How many books do you have?", expected: ["IX-2 BOOK [whq HAVE NUMBER+G-WH]"], source: "Z2004q §5 (NUMBER+G-WH)"}
+  - {id: wh-06, phenomenon: wh_question, en: "Why did the man come back?", expected: ["BEFORE MAN [whq RETURN G-WH]", "MAN [whq RETURN G-WH]"], source: "Z2000 ex.93 (MAN RETURN KYA:)"}
+  - {id: wh-07, phenomenon: wh_question, en: "Which book do you want?", expected: ["IX-2 BOOK [whq WANT G-WH]"], source: "Z2000 p.115"}
+
+  # --- polar questions: non-manual only --------------------------------------------
+  - {id: polar-01, phenomenon: polar_question, en: "Is the book interesting?", expected: ["[q BOOK INTERESTING]", "[q BOOK IX INTERESTING IX]"], source: "Z2004q ex.5"}
+  - {id: polar-02, phenomenon: polar_question, en: "Did you eat?", expected: ["[q BEFORE IX-2 EAT]", "[q IX-2 EAT]"], source: "Z2004q §4.2"}
+  - {id: polar-03, phenomenon: polar_question, en: "Do you like tea?", expected: ["[q IX-2 TEA LIKE]"], source: "Z2004q §4.2"}
+  - {id: polar-04, phenomenon: polar_question, en: "Don't you like sign language?", expected: ["[q IX-2 SIGN LANGUAGE [neg LIKE NOT]]", "[q IX-2 SIGN [neg LIKE NOT]]"], source: "Z2004q ex.3"}
+
+  # --- conditionals -----------------------------------------------------------------
+  - {id: cond-01, phenomenon: conditional, en: "If it rains, I will stay home.", expected: ["[cond RAIN] LATER IX-1 HOUSE STAY"], source: "Z2000 §4.3"}
+
+  # --- complex sentences ------------------------------------------------------------
+  - {id: cx-01, phenomenon: complex, en: "I want to eat food.", expected: ["IX-1 FOOD EAT WANT"], source: "predicate-final (inference)", confidence: low}
+  - {id: cx-02, phenomenon: complex, en: "The food was eaten by the boy.", expected: ["BEFORE BOY FOOD EAT"], source: "Z2000 §4.1.1", confidence: medium}
+  - {id: cx-03, phenomenon: complex, en: "The man who came is my brother.", expected: ["BEFORE MAN COME MAN IX-1 BROTHER"], source: "topic copy, Z2000 pp.90-91", confidence: low}
+  - {id: cx-04, phenomenon: complex, en: "I eat and drink.", expected: ["IX-1 EAT DRINK"], source: "Z2000 p.89", confidence: low}
+  - {id: cx-05, phenomenon: complex, en: "I am hungry. I want food.", expected: ["IX-1 HUNGRY // IX-1 FOOD WANT"], source: "Z2000 p.88"}
+
+  # --- lexicon: fingerspelling and multi-word signs --------------------------------
+  - {id: lex-01, phenomenon: lexicon, en: "My name is Ali.", expected: ["IX-1 NAME A*L*I"], source: "Z2000 §2.3.2"}
+  - {id: lex-02, phenomenon: lexicon, en: "The old man came.", expected: ["BEFORE OLD-MAN COME"], source: "pk-hfad-1 (OLD-MAN)"}

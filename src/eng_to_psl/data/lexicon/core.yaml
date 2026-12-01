@@ -1,0 +1,27 @@
+# Grammatical signs produced by grammar rules (not by English word lookup).
+# Glosses follow Zeshan's typological convention: uppercase English labels,
+# hyphens for one sign spelled with several words, '+' for compounds.
+version: "0.1.0"
+signs:
+  - {id: IX-1, meaning: "index to signer (I/me/my)", source: "Z2000 §4.2.4"}
+  - {id: IX-2, meaning: "index to addressee (you/your)", source: "Z2000 §4.2.4"}
+  - {id: IX-3, meaning: "index to a third-person locus (he/she/it)", source: "Z2000 §4.2.4"}
+  - {id: IX-1-PL, meaning: "plural first person (we/us/our)", source: "Z2000 pp.106-107 (INDEX-PL arc); first-person form assumed"}
+  - {id: IX-PL, meaning: "plural index arc (they/them/their)", source: "Z2000 pp.106-107"}
+  - {id: IX, meaning: "localising index (this/that)", source: "Z2000 §4.2.4 Table 9"}
+  - {id: BEFORE, meaning: "past time frame (Urdu PEHLE)", source: "Z2000 §4.1.2"}
+  - {id: LATER, meaning: "future time frame ('further, later, in future')", source: "Z2000 §4.1.2"}
+  - {id: AFTER, meaning: "'then, after' (in N years)", source: "Z2000 §4.1.2"}
+  - {id: COMPLETE, meaning: "completive aspect particle (Urdu HO_GAYA:)", source: "Z2000 §3.3.1"}
+  - {id: NOT, meaning: "neutral negation (Urdu NAHI:N')", source: "Z2004neg; Z2000 §4.1.3"}
+  - {id: "DON'T", meaning: "negative imperative (Urdu NAHI:N'_KARO)", source: "Z2000 §4.1.3"}
+  - {id: NEVER, meaning: "'never' (unverified sign)", source: "assumption"}
+  - {id: EXIST, meaning: "existential particle (Urdu HAI)", source: "Z2000 p.96"}
+  - {id: MUST, meaning: "'have to/should' particle (Urdu KARO)", source: "Z2000 p.95"}
+  - {id: CAN, meaning: "ability/possibility (position unverified)", source: "assumption"}
+  - {id: PERHAPS, meaning: "possibility", source: "pk-hfad-1 lexicon"}
+  - {id: G-WH, meaning: "general question sign (Urdu KYA:)", source: "Z2004q §5; VV2007"}
+  - {id: TIME+G-WH, meaning: "'when'", source: "Z2004q §5"}
+  - {id: FACE+G-WH, meaning: "'who'", source: "Z2004q §5"}
+  - {id: NUMBER+G-WH, meaning: "'how many'", source: "Z2004q §5"}
+  - {id: RETURN, meaning: "come/go back", source: "Z2000 ex.93 (MAN RETURN KYA:)"}

@@ -1,0 +1,284 @@
+# PSL gloss grammar — versioned data, not code.
+#
+# Every rule names its source and a confidence level:
+#   high   = explicit statement with corpus support in a primary source on Karachi/Pakistani data
+#   medium = explicit primary statement with little data, or IPSL evidence not specific to Pakistan
+#   low    = engineering assumption / inference; needs signer validation
+#
+# Source keys (full references in docs/research/):
+#   Z2000    Zeshan, U. (2000). Sign Language in Indo-Pakistan. Benjamins. (Karachi corpus)
+#   Z2004neg Zeshan, U. (2004). Hand, head, and face: Negative constructions. Linguistic Typology 8.
+#   Z2004q   Zeshan, U. (2004). Interrogative constructions in signed languages. Language 80(1).
+#   VV2007   Perniss, Pfau & Steinbach (eds.) (2007). Visible Variation.
+#
+# Bump `version` on any change that alters output; snapshot tests will show the diff.
+
+version: "0.1.0"
+variety: "Pakistan Sign Language, urban/Karachi variety as described by Zeshan (IPSL)"
+
+# ---------------------------------------------------------------------------
+# Clause-level order: participants first, predicate last, then a clause-final
+# slot for function particles.
+# ---------------------------------------------------------------------------
+clause_order:
+  - slot: time
+    rule: R-TIME-INITIAL
+    source: "Z2000 §4.1.2 pp.91-92 (time signs sentence-initial up to 95%)"
+    confidence: high
+  - slot: subject
+    rule: R-PARTICIPANTS-BEFORE-PREDICATE
+    source: "Z2000 §4.1.1 p.88; S before O is a default only (Z2004neg ex.32 is O-S-V)"
+    confidence: medium
+  - slot: indirect_object
+    rule: R-PARTICIPANTS-BEFORE-PREDICATE
+    source: "Z2000 §4.1.1"
+    confidence: low
+  - slot: object
+    rule: R-PARTICIPANTS-BEFORE-PREDICATE
+    source: "Z2000 §4.1.1"
+    confidence: medium
+  - slot: oblique
+    rule: R-LOCATION-BEFORE-PREDICATE
+    source: "Z2000 §4.1.1 p.89 (agent-location-predicate: I CLUB GO)"
+    confidence: high
+  - slot: complement
+    rule: R-COMPLEMENT-BEFORE-PREDICATE
+    source: "inference from strict predicate-final order (Z2004neg §3.2)"
+    confidence: low
+  - slot: manner
+    rule: R-MODIFIER-BEFORE-HEAD
+    source: "Z2000 §4.1.4 (modifier precedes modified); adverb placement itself undocumented"
+    confidence: low
+  - slot: predicate
+    rule: R-PREDICATE-FINAL
+    source: "Z2004neg §3.2 ('very strict predicate-final word order'); Z2000 p.88"
+    confidence: high
+
+# Order inside the clause-final particle cluster. The literature documents that each
+# particle is clause-final but NOT their relative order when several co-occur.
+particle_order:
+  rule: R-PARTICLE-ORDER
+  source: "undocumented; engineering assumption pending signer review"
+  confidence: low
+  order: [completive, modal, negation, question]
+
+# ---------------------------------------------------------------------------
+# Noun phrase order: modifiers (incl. possessors) precede the head; numerals and
+# quantifiers follow it; plural -s is not marked.
+# ---------------------------------------------------------------------------
+np_order:
+  rule: R-NP-ORDER
+  source: "Z2000 §4.1.4 pp.97-99 (I FATHER, HEARING SIBLING); numerals after noun: Z2000 ex.39/68 (DEAF TWO); DEAF ALL (pp.90-91)"
+  confidence: medium
+  order: [possessor, nominal_modifier, adjective, head, apposition, numeral, quantifier, demonstrative]
+
+plural_marking:
+  rule: R-NO-PLURAL
+  source: "VV2007 ch.1 citing Z2000 (only CHILD reduplicates)"
+  confidence: high
+  # Nouns are glossed by lemma; English -s is dropped.
+
+# ---------------------------------------------------------------------------
+# Tense and aspect
+# ---------------------------------------------------------------------------
+tense:
+  past:
+    sign: BEFORE
+    rule: R-PAST-BEFORE
+    source: "Z2000 §4.1.2 p.91, §3.3.1 p.64 ('before' expresses past, mostly sentence-initial)"
+    confidence: high
+    # Only emitted when the sentence has no explicit time adverbial.
+  future:
+    sign: LATER
+    rule: R-FUTURE-LATER
+    source: "Z2000 §4.1.2 p.91 ('further, later, in future')"
+    confidence: medium
+  present:
+    sign: null  # present is unmarked
+  duration_ago:
+    sign: BEFORE  # TWO+YEAR BEFORE 'two years ago'
+    rule: R-DURATION-BEFORE
+    source: "Z2000 p.91"
+    confidence: high
+  duration_in:
+    sign: AFTER  # TWO+YEAR AFTER 'in two years'
+    rule: R-DURATION-AFTER
+    source: "Z2000 p.91"
+    confidence: medium
+
+completive:
+  sign: COMPLETE  # Urdu-based gloss in Z2000: HO_GAYA: ; not a past marker
+  rule: R-COMPLETIVE-FINAL
+  source: "Z2000 §3.3.1 pp.62-65, Table 8 (84-90% clause-final)"
+  confidence: high
+
+progressive:
+  rule: R-NO-PROGRESSIVE
+  source: "Z2000 §4.1.2-4.1.3: no post-verbal progressive particle described"
+  confidence: medium
+  # No sign emitted.
+
+# ---------------------------------------------------------------------------
+# Negation
+# ---------------------------------------------------------------------------
+negation:
+  sign: NOT  # NAHI:N' (neutral)
+  rule: R-NEG-FINAL
+  source: "Z2004neg §3.2 ex.32 (all negatives clause-final; other positions ungrammatical); Z2000 Table 8"
+  confidence: high
+  nmm: neg  # headshake; scope = predicate up to the particle (Z2000 pp.113-115)
+  imperative_sign: "DON'T"  # NAHI:N'_KARO, 100% clause-final (Z2000 Table 8)
+  imperative_rule: R-NEG-IMPERATIVE
+  never_sign: NEVER
+  never_confidence: low
+  # Karachi has no suppletive negatives (Z2004neg §3), so "there is no X" / "have no X"
+  # use the neutral NOT rather than an Indian-dialect NOT-EXIST sign.
+  existential_sign: NOT
+  existential_rule: R-NEG-EXISTENTIAL
+  existential_source: "Z2004neg §3 (Karachi dialect: no suppletive negatives); I TEA NAHI:N' (Z2000 p.95)"
+
+existential:
+  sign: EXIST  # HAI, clause-final (Z2000 p.96)
+  rule: R-EXISTENTIAL
+  source: "Z2000 p.96"
+  confidence: medium
+
+# Modal particles in the clause-final slot.
+modals:
+  rule: R-MODAL-FINAL
+  source: "KARO 'have to/should' is clause-final (Z2000 p.95); CAN/PERHAPS position is an assumption"
+  confidence: low
+  signs:
+    should: MUST
+    must: MUST
+    ought: MUST
+    have_to: MUST
+    can: CAN
+    could: CAN
+    may: PERHAPS
+    might: PERHAPS
+
+# ---------------------------------------------------------------------------
+# Questions: one general question sign G-WH, strictly clause-final; specific
+# meanings via a preceding noun. Polar questions are non-manual only.
+# ---------------------------------------------------------------------------
+wh:
+  rule: R-WH-FINAL
+  source: "Z2000 §4.3.2 p.115; Z2004q §5 pp.22-23 (TIME+G-WH, FACE+G-WH, NUMBER+G-WH); VV2007"
+  confidence: high
+  nmm: whq  # scope: latter part of the clause, usually the predicate (Z2000 p.115)
+  general: G-WH
+  signs:
+    what: G-WH
+    which: G-WH
+    why: G-WH
+    where: G-WH
+    how: G-WH
+    whose: G-WH
+    who: FACE+G-WH
+    whom: FACE+G-WH
+    when: TIME+G-WH
+    how_many: NUMBER+G-WH
+    how_much: G-WH
+
+polar_question:
+  rule: R-POLAR-NMM
+  source: "Z2004q §4.2 ex.5 (head forward, eyes wide, eye contact; no manual particle)"
+  confidence: high
+  nmm: q
+  final_index: false  # Z2004q ex.5 shows an optional clause-final INDEX; off by default
+
+conditional:
+  rule: R-CONDITIONAL-NMM
+  source: "Z2000 §4.3 (raised brows over the condition, nod, pause); condition first"
+  confidence: medium
+  nmm: cond
+
+imperative:
+  rule: R-IMPERATIVE
+  source: "Z2000 p.95 (KARO/JAO optional clause-final particles)"
+  confidence: medium
+  particle: null  # set to e.g. MUST to always emit KARO
+
+# ---------------------------------------------------------------------------
+# Pronouns: INDEX pointing. Possessives use the same pointing sign before the
+# possessed noun (I FATHER 'my father', Z2000 §4.1.4).
+# ---------------------------------------------------------------------------
+pronouns:
+  rule: R-INDEX-PRONOUN
+  source: "Z2000 §4.2.4 pp.105-107 (anaphoric INDEX ~ pronouns; INDEX-PL arc)"
+  confidence: high
+  signs:
+    i: IX-1
+    me: IX-1
+    my: IX-1
+    mine: IX-1
+    myself: IX-1
+    you: IX-2
+    your: IX-2
+    yours: IX-2
+    yourself: IX-2
+    yourselves: IX-2
+    he: IX-3
+    him: IX-3
+    his: IX-3
+    himself: IX-3
+    she: IX-3
+    her: IX-3
+    hers: IX-3
+    herself: IX-3
+    it: IX-3
+    its: IX-3
+    itself: IX-3
+    we: IX-1-PL
+    us: IX-1-PL
+    our: IX-1-PL
+    ours: IX-1-PL
+    ourselves: IX-1-PL
+    they: IX-PL
+    them: IX-PL
+    their: IX-PL
+    theirs: IX-PL
+    themselves: IX-PL
+  drop_first_person_subject: false  # Z2000 p.89: 'I' often omitted; off for clarity
+
+demonstratives:
+  rule: R-DEMONSTRATIVE-INDEX
+  source: "Z2000 §4.2.4 Table 9 (localising INDEX follows the noun in 57% of cases)"
+  confidence: medium
+  sign: IX
+  words: [this, that, these, those]
+
+# Quantifiers follow the noun like numerals (DEAF ALL ..., Z2000 pp.90-91).
+quantifiers: [all, every, each, many, much, some, few, several, both, most]
+
+# Words dropped entirely: no articles and no copula in PSL.
+dropped:
+  rule: R-DROP-FUNCTION-WORDS
+  source: "Z2004q ex.2 (no copula); no articles (Kar & Raina 2008, ISL)"
+  confidence: high
+
+# Prepositions are dropped (spatial relations are expressed through localisation,
+# Z2000 §3.2, §4.2). Listed ones are kept as signs before their noun phrase.
+keep_prepositions: []
+
+# English time words that open the time frame (fronted).
+time_words:
+  [now, today, tonight, yesterday, tomorrow, morning, evening, afternoon, night, week, month,
+   year, day, monday, tuesday, wednesday, thursday, friday, saturday, sunday, january, february,
+   march, april, may, june, july, august, september, october, november, december, later, soon,
+   already, recently, earlier]
+
+# Location adverbs that act as arguments (Go home -> HOME GO).
+locative_adverbs: [home, here, there, outside, inside, abroad, upstairs, downstairs, everywhere]
+
+# Subject 'it' of these verbs is an expletive and is not signed.
+weather_verbs: [rain, snow, thunder, hail, drizzle, pour]
+
+# Phrasal verbs: particle combinations with a known single gloss. Otherwise the
+# particle is dropped.
+phrasal_verbs:
+  come back: RETURN
+  go back: RETURN
+  wake up: WAKE
+  give up: QUIT

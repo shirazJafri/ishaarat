@@ -1,4 +1,9 @@
-GrammarFixerModel.joblib
-GrammarFixerTokenizer.joblib
-/__pycache__
-/static
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+eval/results*.json

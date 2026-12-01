@@ -1,0 +1,4591 @@
+{
+ "name": "pk-hfad-1",
+ "description": "PSL signs taught at Hamza Foundation Academy for the Deaf, Lahore.",
+ "license": "CC-BY-4.0",
+ "attribution": "sign-language-translator/sign-language-datasets (Mudassar Iqbal et al.)",
+ "source_url": "https://raw.githubusercontent.com/sign-language-translator/sign-language-datasets/8bb3ac7641c9be94faf75765c8489e5ee758fbba/parallel_texts/pk-dictionary-mapping.json",
+ "fingerspelling_alphabet": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K",
+  "M",
+  "N",
+  "P",
+  "Q",
+  "R",
+  "S",
+  "T",
+  "U",
+  "V",
+  "W",
+  "X",
+  "Y",
+  "Z"
+ ],
+ "entries": [
+  {
+   "id": "ACCOUNTING",
+   "forms": [
+    "accounting",
+    "math",
+    "maths",
+    "mathematics"
+   ],
+   "source_label": "pk-hfad-1_accounting"
+  },
+  {
+   "id": "ACHE",
+   "forms": [
+    "ache",
+    "pain",
+    "suffer",
+    "suffering"
+   ],
+   "source_label": "pk-hfad-1_ache"
+  },
+  {
+   "id": "ACHIEVEMENT",
+   "forms": [
+    "achievement",
+    "conquest",
+    "success",
+    "succeed",
+    "succeeded",
+    "successful",
+    "victory"
+   ],
+   "source_label": "pk-hfad-1_achievement"
+  },
+  {
+   "id": "ACT-UPON",
+   "forms": [
+    "act upon",
+    "process"
+   ],
+   "source_label": "pk-hfad-1_act-upon"
+  },
+  {
+   "id": "ADMIRE",
+   "forms": [
+    "admire",
+    "liked",
+    "liking",
+    "keenness"
+   ],
+   "source_label": "pk-hfad-1_admire"
+  },
+  {
+   "id": "AFGHANISTAN",
+   "forms": [
+    "afghanistan"
+   ],
+   "source_label": "pk-hfad-1_afghanistan"
+  },
+  {
+   "id": "AGAIN",
+   "forms": [
+    "again"
+   ],
+   "source_label": "pk-hfad-1_again"
+  },
+  {
+   "id": "AGE",
+   "forms": [
+    "age"
+   ],
+   "source_label": "pk-hfad-1_age"
+  },
+  {
+   "id": "AIR",
+   "forms": [
+    "air"
+   ],
+   "source_label": "pk-hfad-1_air"
+  },
+  {
+   "id": "AIRPLANE",
+   "forms": [
+    "airplane",
+    "aeroplane",
+    "aircraft"
+   ],
+   "source_label": "pk-hfad-1_airplane"
+  },
+  {
+   "id": "ALAYHE-ASSALLAM",
+   "forms": [
+    "alayhe assallam"
+   ],
+   "source_label": "pk-hfad-1_alayhe-assallam"
+  },
+  {
+   "id": "ALHAMRA",
+   "forms": [
+    "alhamra"
+   ],
+   "source_label": "pk-hfad-1_alhamra"
+  },
+  {
+   "id": "ALL",
+   "forms": [
+    "all",
+    "every",
+    "entire"
+   ],
+   "source_label": "pk-hfad-1_all"
+  },
+  {
+   "id": "ALLAH",
+   "forms": [
+    "allah",
+    "god"
+   ],
+   "source_label": "pk-hfad-1_allah"
+  },
+  {
+   "id": "ALLAMA-IQBAL",
+   "forms": [
+    "allama iqbal",
+    "allama mohammad iqbal",
+    "allama muhammad iqbal"
+   ],
+   "source_label": "pk-hfad-1_allama-iqbal"
+  },
+  {
+   "id": "ALWAYS",
+   "forms": [
+    "always",
+    "forever"
+   ],
+   "source_label": "pk-hfad-1_always"
+  },
+  {
+   "id": "AM",
+   "forms": [
+    "am"
+   ],
+   "source_label": "pk-hfad-1_am"
+  },
+  {
+   "id": "AMBULANCE",
+   "forms": [
+    "ambulance"
+   ],
+   "source_label": "pk-hfad-1_ambulance"
+  },
+  {
+   "id": "ANARKALI",
+   "forms": [
+    "anarkali"
+   ],
+   "source_label": "pk-hfad-1_anarkali"
+  },
+  {
+   "id": "AND",
+   "forms": [
+    "and"
+   ],
+   "source_label": "pk-hfad-1_and"
+  },
+  {
+   "id": "ANGEL",
+   "forms": [
+    "angel"
+   ],
+   "source_label": "pk-hfad-1_angel"
+  },
+  {
+   "id": "ANGER",
+   "forms": [
+    "anger",
+    "furious",
+    "wrath"
+   ],
+   "source_label": "pk-hfad-1_anger"
+  },
+  {
+   "id": "ANTONYM",
+   "forms": [
+    "antonym"
+   ],
+   "source_label": "pk-hfad-1_antonym"
+  },
+  {
+   "id": "ANXIOUS",
+   "forms": [
+    "anxious",
+    "restless",
+    "restlessness",
+    "anxiety"
+   ],
+   "source_label": "pk-hfad-1_anxious"
+  },
+  {
+   "id": "APOSTLE",
+   "forms": [
+    "apostle"
+   ],
+   "source_label": "pk-hfad-1_apostle"
+  },
+  {
+   "id": "APPLE",
+   "forms": [
+    "apple"
+   ],
+   "source_label": "pk-hfad-1_apple"
+  },
+  {
+   "id": "APPROVAL",
+   "forms": [
+    "approval",
+    "approve",
+    "consent",
+    "permission"
+   ],
+   "source_label": "pk-hfad-1_approval"
+  },
+  {
+   "id": "APRICOT",
+   "forms": [
+    "apricot"
+   ],
+   "source_label": "pk-hfad-1_apricot"
+  },
+  {
+   "id": "ARE",
+   "forms": [
+    "are"
+   ],
+   "source_label": "pk-hfad-1_are"
+  },
+  {
+   "id": "ARROGANCE",
+   "forms": [
+    "arrogance",
+    "arrogant"
+   ],
+   "source_label": "pk-hfad-1_arrogance"
+  },
+  {
+   "id": "ART",
+   "forms": [
+    "art",
+    "arts"
+   ],
+   "source_label": "pk-hfad-1_art"
+  },
+  {
+   "id": "ASR",
+   "forms": [
+    "asr"
+   ],
+   "source_label": "pk-hfad-1_asr"
+  },
+  {
+   "id": "AT",
+   "forms": [
+    "at"
+   ],
+   "source_label": "pk-hfad-1_at"
+  },
+  {
+   "id": "AUSTRALIA",
+   "forms": [
+    "australia",
+    "australian"
+   ],
+   "source_label": "pk-hfad-1_australia"
+  },
+  {
+   "id": "AUTUMN",
+   "forms": [
+    "autumn"
+   ],
+   "source_label": "pk-hfad-1_autumn"
+  },
+  {
+   "id": "BACKBITING",
+   "forms": [
+    "backbiting"
+   ],
+   "source_label": "pk-hfad-1_backbiting"
+  },
+  {
+   "id": "BADSHAHI-MOSQUE",
+   "forms": [
+    "badshahi mosque",
+    "badshahi masjid"
+   ],
+   "source_label": "pk-hfad-1_badshahi-mosque"
+  },
+  {
+   "id": "BALL-POINT",
+   "forms": [
+    "ball point",
+    "ballpoint",
+    "ball point pen",
+    "ballpoint pen"
+   ],
+   "source_label": "pk-hfad-1_ballpoint"
+  },
+  {
+   "id": "BALOCHISTAN",
+   "forms": [
+    "balochistan"
+   ],
+   "source_label": "pk-hfad-1_balochistan"
+  },
+  {
+   "id": "BANANA",
+   "forms": [
+    "banana",
+    "bananas"
+   ],
+   "source_label": "pk-hfad-1_banana"
+  },
+  {
+   "id": "BANGLADESH",
+   "forms": [
+    "bangladesh"
+   ],
+   "source_label": "pk-hfad-1_bangladesh"
+  },
+  {
+   "id": "BEAUTIFUL",
+   "forms": [
+    "beautiful",
+    "beauty",
+    "handsome",
+    "gorgeous"
+   ],
+   "source_label": "pk-hfad-1_beautiful"
+  },
+  {
+   "id": "BEFORE",
+   "forms": [
+    "before",
+    "prior",
+    "previous"
+   ],
+   "source_label": "pk-hfad-1_before"
+  },
+  {
+   "id": "BEG",
+   "forms": [
+    "beg"
+   ],
+   "source_label": "pk-hfad-1_beg"
+  },
+  {
+   "id": "BEGGAR",
+   "forms": [
+    "beggar",
+    "mendicant"
+   ],
+   "source_label": "pk-hfad-1_beggar"
+  },
+  {
+   "id": "BELL",
+   "forms": [
+    "bell"
+   ],
+   "source_label": "pk-hfad-1_bell"
+  },
+  {
+   "id": "BENEFICIAL",
+   "forms": [
+    "beneficial",
+    "benefit",
+    "utility",
+    "helpful",
+    "advantage",
+    "advantageous",
+    "useful",
+    "usefulness",
+    "convenience",
+    "convenient"
+   ],
+   "source_label": "pk-hfad-1_benefit"
+  },
+  {
+   "id": "BEVERAGE",
+   "forms": [
+    "beverage"
+   ],
+   "source_label": "pk-hfad-1_beverage"
+  },
+  {
+   "id": "BIRTHDAY",
+   "forms": [
+    "birthday",
+    "anniversary"
+   ],
+   "source_label": "pk-hfad-1_birthday"
+  },
+  {
+   "id": "BISCUIT",
+   "forms": [
+    "biscuit",
+    "cookie",
+    "biscuits",
+    "cookies"
+   ],
+   "source_label": "pk-hfad-1_biscuit"
+  },
+  {
+   "id": "BLACK",
+   "forms": [
+    "black"
+   ],
+   "source_label": "pk-hfad-1_black"
+  },
+  {
+   "id": "BLESSING",
+   "forms": [
+    "blessing"
+   ],
+   "source_label": "pk-hfad-1_blessing"
+  },
+  {
+   "id": "BLUE",
+   "forms": [
+    "blue"
+   ],
+   "source_label": "pk-hfad-1_blue"
+  },
+  {
+   "id": "BOOK",
+   "forms": [
+    "book",
+    "textbook"
+   ],
+   "source_label": "pk-hfad-1_book"
+  },
+  {
+   "id": "BOOKSTORE",
+   "forms": [
+    "bookstore",
+    "bookshop"
+   ],
+   "source_label": "pk-hfad-1_bookshop"
+  },
+  {
+   "id": "BOY",
+   "forms": [
+    "boy"
+   ],
+   "source_label": "pk-hfad-1_boy"
+  },
+  {
+   "id": "BREAD",
+   "forms": [
+    "bread"
+   ],
+   "source_label": "pk-hfad-1_bread"
+  },
+  {
+   "id": "BRIBERY",
+   "forms": [
+    "bribery",
+    "bribe"
+   ],
+   "source_label": "pk-hfad-1_bribery"
+  },
+  {
+   "id": "BROTHER",
+   "forms": [
+    "brother"
+   ],
+   "source_label": "pk-hfad-1_brother"
+  },
+  {
+   "id": "BROTHERS-WIFE",
+   "forms": [
+    "brother's wife"
+   ],
+   "source_label": "pk-hfad-1_brothers-wife"
+  },
+  {
+   "id": "BROWN",
+   "forms": [
+    "brown"
+   ],
+   "source_label": "pk-hfad-1_brown"
+  },
+  {
+   "id": "BUNNY",
+   "forms": [
+    "bunny",
+    "rabbit",
+    "hare"
+   ],
+   "source_label": "pk-hfad-1_bunny"
+  },
+  {
+   "id": "BURGER",
+   "forms": [
+    "burger"
+   ],
+   "source_label": "pk-hfad-1_burger"
+  },
+  {
+   "id": "BUS",
+   "forms": [
+    "bus"
+   ],
+   "source_label": "pk-hfad-1_bus"
+  },
+  {
+   "id": "BUS-STOP",
+   "forms": [
+    "bus stop",
+    "busstop",
+    "bus station",
+    "bus stand"
+   ],
+   "source_label": "pk-hfad-1_bus-stop"
+  },
+  {
+   "id": "BUSY",
+   "forms": [
+    "busy",
+    "preoccupied"
+   ],
+   "source_label": "pk-hfad-1_busy"
+  },
+  {
+   "id": "BUTTER",
+   "forms": [
+    "butter"
+   ],
+   "source_label": "pk-hfad-1_butter"
+  },
+  {
+   "id": "CAKE",
+   "forms": [
+    "cake"
+   ],
+   "source_label": "pk-hfad-1_cake"
+  },
+  {
+   "id": "CALCULATOR",
+   "forms": [
+    "calculator"
+   ],
+   "source_label": "pk-hfad-1_calculator"
+  },
+  {
+   "id": "CALENDAR",
+   "forms": [
+    "calendar"
+   ],
+   "source_label": "pk-hfad-1_calendar"
+  },
+  {
+   "id": "CALM",
+   "forms": [
+    "calm",
+    "calmness",
+    "peace of mind",
+    "tranquility"
+   ],
+   "source_label": "pk-hfad-1_calm"
+  },
+  {
+   "id": "CAMEL",
+   "forms": [
+    "camel"
+   ],
+   "source_label": "pk-hfad-1_camel"
+  },
+  {
+   "id": "CAMERA",
+   "forms": [
+    "camera"
+   ],
+   "source_label": "pk-hfad-1_camera"
+  },
+  {
+   "id": "CANAL",
+   "forms": [
+    "canal"
+   ],
+   "source_label": "pk-hfad-1_canal"
+  },
+  {
+   "id": "CAR",
+   "forms": [
+    "car"
+   ],
+   "source_label": "pk-hfad-1_car"
+  },
+  {
+   "id": "CARROT",
+   "forms": [
+    "carrot"
+   ],
+   "source_label": "pk-hfad-1_carrot"
+  },
+  {
+   "id": "CARTOON",
+   "forms": [
+    "cartoon",
+    "cartoonish"
+   ],
+   "source_label": "pk-hfad-1_cartoon"
+  },
+  {
+   "id": "CASTLE",
+   "forms": [
+    "castle",
+    "fort",
+    "fortress"
+   ],
+   "source_label": "pk-hfad-1_castle"
+  },
+  {
+   "id": "CAT",
+   "forms": [
+    "cat"
+   ],
+   "source_label": "pk-hfad-1_cat"
+  },
+  {
+   "id": "CAULIFLOWER",
+   "forms": [
+    "cauliflower"
+   ],
+   "source_label": "pk-hfad-1_cauliflower"
+  },
+  {
+   "id": "CELEBRATION",
+   "forms": [
+    "celebration",
+    "celebrate"
+   ],
+   "source_label": "pk-hfad-1_celebration"
+  },
+  {
+   "id": "CHAIR",
+   "forms": [
+    "chair"
+   ],
+   "source_label": "pk-hfad-1_chair"
+  },
+  {
+   "id": "CHAIRMAN",
+   "forms": [
+    "chairman",
+    "chairperson",
+    "chairwoman"
+   ],
+   "source_label": "pk-hfad-1_chairman"
+  },
+  {
+   "id": "CHAKWAL",
+   "forms": [
+    "chakwal"
+   ],
+   "source_label": "pk-hfad-1_chakwal"
+  },
+  {
+   "id": "CHANA-CHAAT",
+   "forms": [
+    "chana chaat"
+   ],
+   "source_label": "pk-hfad-1_chana-chaat"
+  },
+  {
+   "id": "CHAUBURJI",
+   "forms": [
+    "chauburji"
+   ],
+   "source_label": "pk-hfad-1_chauburji"
+  },
+  {
+   "id": "CHAUDHARY",
+   "forms": [
+    "chaudhary"
+   ],
+   "source_label": "pk-hfad-1_chaudhary"
+  },
+  {
+   "id": "CHEIF",
+   "forms": [
+    "cheif"
+   ],
+   "source_label": "pk-hfad-1_cheif"
+  },
+  {
+   "id": "CHICKEN",
+   "forms": [
+    "chicken",
+    "hen",
+    "cock",
+    "rooster"
+   ],
+   "source_label": "pk-hfad-1_chicken"
+  },
+  {
+   "id": "CHICKEN-MEAT",
+   "forms": [
+    "chicken meat"
+   ],
+   "source_label": "pk-hfad-1_chicken-meat"
+  },
+  {
+   "id": "CHINA",
+   "forms": [
+    "china"
+   ],
+   "source_label": "pk-hfad-1_china"
+  },
+  {
+   "id": "CHINA-CLAY",
+   "forms": [
+    "china clay"
+   ],
+   "source_label": "pk-hfad-1_china-clay"
+  },
+  {
+   "id": "CHRISTIAN",
+   "forms": [
+    "christian",
+    "christians",
+    "christianity"
+   ],
+   "source_label": "pk-hfad-1_christian"
+  },
+  {
+   "id": "CITY",
+   "forms": [
+    "city"
+   ],
+   "source_label": "pk-hfad-1_city"
+  },
+  {
+   "id": "CLASSROOM",
+   "forms": [
+    "classroom"
+   ],
+   "source_label": "pk-hfad-1_classroom"
+  },
+  {
+   "id": "CLAY",
+   "forms": [
+    "clay"
+   ],
+   "source_label": "pk-hfad-1_clay"
+  },
+  {
+   "id": "CLOSED",
+   "forms": [
+    "closed",
+    "shut"
+   ],
+   "source_label": "pk-hfad-1_shut"
+  },
+  {
+   "id": "CLOSET",
+   "forms": [
+    "closet",
+    "cupboard"
+   ],
+   "source_label": "pk-hfad-1_closet"
+  },
+  {
+   "id": "COAL",
+   "forms": [
+    "coal",
+    "charcoal"
+   ],
+   "source_label": "pk-hfad-1_coal"
+  },
+  {
+   "id": "COCONUT",
+   "forms": [
+    "coconut"
+   ],
+   "source_label": "pk-hfad-1_coconut"
+  },
+  {
+   "id": "COFFEE",
+   "forms": [
+    "coffee"
+   ],
+   "source_label": "pk-hfad-1_coffee"
+  },
+  {
+   "id": "COLD",
+   "forms": [
+    "cold",
+    "cool",
+    "chill",
+    "chilled",
+    "chilly",
+    "winter"
+   ],
+   "source_label": "pk-hfad-1_cold"
+  },
+  {
+   "id": "COLLECTION",
+   "forms": [
+    "collection"
+   ],
+   "source_label": "pk-hfad-1_collection"
+  },
+  {
+   "id": "COLLEGE",
+   "forms": [
+    "college"
+   ],
+   "source_label": "pk-hfad-1_college"
+  },
+  {
+   "id": "COLOR",
+   "forms": [
+    "color",
+    "colour",
+    "complexion"
+   ],
+   "source_label": "pk-hfad-1_color"
+  },
+  {
+   "id": "COME-AND-GO",
+   "forms": [
+    "come and go",
+    "transportation",
+    "came and went",
+    "coming and going"
+   ],
+   "source_label": "pk-hfad-1_came-and-went"
+  },
+  {
+   "id": "COMPETITION",
+   "forms": [
+    "competition",
+    "competitiveness",
+    "rivalry"
+   ],
+   "source_label": "pk-hfad-1_competition"
+  },
+  {
+   "id": "COMPLAINT",
+   "forms": [
+    "complaint",
+    "complain",
+    "complaining"
+   ],
+   "source_label": "pk-hfad-1_complaint"
+  },
+  {
+   "id": "COMPLETE",
+   "forms": [
+    "complete",
+    "completed",
+    "full"
+   ],
+   "source_label": "pk-hfad-1_complete"
+  },
+  {
+   "id": "CONTINENT",
+   "forms": [
+    "continent",
+    "continental"
+   ],
+   "source_label": "pk-hfad-1_continent"
+  },
+  {
+   "id": "CONVERSATION",
+   "forms": [
+    "conversation",
+    "talk",
+    "chat",
+    "gossip"
+   ],
+   "source_label": "pk-hfad-1_conversation"
+  },
+  {
+   "id": "CORIANDER",
+   "forms": [
+    "coriander",
+    "parsley"
+   ],
+   "source_label": "pk-hfad-1_coriander"
+  },
+  {
+   "id": "CORPORATION",
+   "forms": [
+    "corporation",
+    "corporate"
+   ],
+   "source_label": "pk-hfad-1_company(corporation)"
+  },
+  {
+   "id": "COW",
+   "forms": [
+    "cow"
+   ],
+   "source_label": "pk-hfad-1_cow"
+  },
+  {
+   "id": "COW-MEAT",
+   "forms": [
+    "cow meat",
+    "beef"
+   ],
+   "source_label": "pk-hfad-1_cow-meat"
+  },
+  {
+   "id": "CROCODILE",
+   "forms": [
+    "crocodile",
+    "alligator"
+   ],
+   "source_label": "pk-hfad-1_crocodile"
+  },
+  {
+   "id": "CROW",
+   "forms": [
+    "crow",
+    "raven"
+   ],
+   "source_label": "pk-hfad-1_crow"
+  },
+  {
+   "id": "CROWD",
+   "forms": [
+    "crowd",
+    "crowded",
+    "horde",
+    "swarm"
+   ],
+   "source_label": "pk-hfad-1_crowd"
+  },
+  {
+   "id": "CRUELTY",
+   "forms": [
+    "cruelty",
+    "brutal",
+    "cruel",
+    "coercion",
+    "brutality",
+    "merciless"
+   ],
+   "source_label": "pk-hfad-1_cruelty"
+  },
+  {
+   "id": "CUCUMBER",
+   "forms": [
+    "cucumber"
+   ],
+   "source_label": "pk-hfad-1_cucumber"
+  },
+  {
+   "id": "CUNNING",
+   "forms": [
+    "cunning",
+    "clever"
+   ],
+   "source_label": "pk-hfad-1_cunning"
+  },
+  {
+   "id": "DACOIT",
+   "forms": [
+    "dacoit",
+    "robber",
+    "robbery",
+    "bandit"
+   ],
+   "source_label": "pk-hfad-1_dacoit"
+  },
+  {
+   "id": "DAHI-BHALLY",
+   "forms": [
+    "dahi bhally",
+    "dahi bhale"
+   ],
+   "source_label": "pk-hfad-1_dahi-bhally"
+  },
+  {
+   "id": "DAMAGE",
+   "forms": [
+    "damage",
+    "loss"
+   ],
+   "source_label": "pk-hfad-1_damage"
+  },
+  {
+   "id": "DAUGHTER",
+   "forms": [
+    "daughter"
+   ],
+   "source_label": "pk-hfad-1_daughter"
+  },
+  {
+   "id": "DAY",
+   "forms": [
+    "day"
+   ],
+   "source_label": "pk-hfad-1_day"
+  },
+  {
+   "id": "DAY-AFTER-TOMORROW",
+   "forms": [
+    "day after tomorrow"
+   ],
+   "source_label": "pk-hfad-1_day-after-tomorrow"
+  },
+  {
+   "id": "DECENT",
+   "forms": [
+    "decent",
+    "gentleman",
+    "honourable",
+    "well mannered"
+   ],
+   "source_label": "pk-hfad-1_decent"
+  },
+  {
+   "id": "DECORATED",
+   "forms": [
+    "decorated",
+    "decoration",
+    "decorate"
+   ],
+   "source_label": "pk-hfad-1_decorated"
+  },
+  {
+   "id": "DEFAMATION",
+   "forms": [
+    "defamation",
+    "dishonoured",
+    "humiliation",
+    "humiliated",
+    "insult",
+    "disgrace",
+    "insulted",
+    "defamed",
+    "disgraced"
+   ],
+   "source_label": "pk-hfad-1_defamation"
+  },
+  {
+   "id": "DESERTED",
+   "forms": [
+    "deserted",
+    "uninhabited",
+    "desolate",
+    "abandoned"
+   ],
+   "source_label": "pk-hfad-1_deserted"
+  },
+  {
+   "id": "DESIRE",
+   "forms": [
+    "desire",
+    "wish"
+   ],
+   "source_label": "pk-hfad-1_desire"
+  },
+  {
+   "id": "DESK",
+   "forms": [
+    "desk"
+   ],
+   "source_label": "pk-hfad-1_desk"
+  },
+  {
+   "id": "DIARY",
+   "forms": [
+    "diary"
+   ],
+   "source_label": "pk-hfad-1_diary"
+  },
+  {
+   "id": "DIFFICULT",
+   "forms": [
+    "difficult",
+    "difficulty",
+    "hardship"
+   ],
+   "source_label": "pk-hfad-1_difficult"
+  },
+  {
+   "id": "DISCIPLINE",
+   "forms": [
+    "discipline"
+   ],
+   "source_label": "pk-hfad-1_discipline"
+  },
+  {
+   "id": "DOG",
+   "forms": [
+    "dog",
+    "doggy",
+    "bitch"
+   ],
+   "source_label": "pk-hfad-1_dog"
+  },
+  {
+   "id": "DONKEY",
+   "forms": [
+    "donkey"
+   ],
+   "source_label": "pk-hfad-1_donkey"
+  },
+  {
+   "id": "DOOR",
+   "forms": [
+    "door"
+   ],
+   "source_label": "pk-hfad-1_gate(noun)"
+  },
+  {
+   "id": "DRAMA",
+   "forms": [
+    "drama",
+    "drama serial",
+    "drama series"
+   ],
+   "source_label": "pk-hfad-1_drama"
+  },
+  {
+   "id": "DREAM",
+   "forms": [
+    "dream"
+   ],
+   "source_label": "pk-hfad-1_dream"
+  },
+  {
+   "id": "DUBAI",
+   "forms": [
+    "dubai"
+   ],
+   "source_label": "pk-hfad-1_dubai"
+  },
+  {
+   "id": "DUCK",
+   "forms": [
+    "duck"
+   ],
+   "source_label": "pk-hfad-1_duck"
+  },
+  {
+   "id": "DUPLICATE",
+   "forms": [
+    "duplicate",
+    "plagiarize",
+    "plagiarism",
+    "copying"
+   ],
+   "source_label": "pk-hfad-1_duplicate"
+  },
+  {
+   "id": "EASY",
+   "forms": [
+    "easy",
+    "ease",
+    "easiness",
+    "easily"
+   ],
+   "source_label": "pk-hfad-1_easy"
+  },
+  {
+   "id": "EGG",
+   "forms": [
+    "egg"
+   ],
+   "source_label": "pk-hfad-1_egg"
+  },
+  {
+   "id": "EGGPLANT",
+   "forms": [
+    "eggplant",
+    "brinjal",
+    "aubergine"
+   ],
+   "source_label": "pk-hfad-1_eggplant"
+  },
+  {
+   "id": "EIGHT",
+   "forms": [
+    "8",
+    "eight"
+   ],
+   "source_label": "pk-hfad-1_8"
+  },
+  {
+   "id": "ELECTION",
+   "forms": [
+    "election",
+    "elections",
+    "vote",
+    "voting"
+   ],
+   "source_label": "pk-hfad-1_election"
+  },
+  {
+   "id": "ELEPHANT",
+   "forms": [
+    "elephant"
+   ],
+   "source_label": "pk-hfad-1_elephant"
+  },
+  {
+   "id": "EMBARRASSED",
+   "forms": [
+    "embarrassed",
+    "embarrassing",
+    "embarrassment",
+    "ashamed"
+   ],
+   "source_label": "pk-hfad-1_embarrassed"
+  },
+  {
+   "id": "EMERGENCY",
+   "forms": [
+    "emergency"
+   ],
+   "source_label": "pk-hfad-1_emergency"
+  },
+  {
+   "id": "ENEMY",
+   "forms": [
+    "enemy",
+    "hostility",
+    "enmity",
+    "animosity"
+   ],
+   "source_label": "pk-hfad-1_enemy"
+  },
+  {
+   "id": "ENGLAND",
+   "forms": [
+    "england"
+   ],
+   "source_label": "pk-hfad-1_england"
+  },
+  {
+   "id": "ERASER",
+   "forms": [
+    "eraser"
+   ],
+   "source_label": "pk-hfad-1_eraser"
+  },
+  {
+   "id": "ETHNICITY",
+   "forms": [
+    "ethnicity",
+    "ethnic"
+   ],
+   "source_label": "pk-hfad-1_ethnicity"
+  },
+  {
+   "id": "EVENING",
+   "forms": [
+    "evening"
+   ],
+   "source_label": "pk-hfad-1_evening"
+  },
+  {
+   "id": "EXAMINATION",
+   "forms": [
+    "examination",
+    "exam",
+    "test"
+   ],
+   "source_label": "pk-hfad-1_examination"
+  },
+  {
+   "id": "EXERCISE",
+   "forms": [
+    "exercise",
+    "workout"
+   ],
+   "source_label": "pk-hfad-1_workout"
+  },
+  {
+   "id": "EXHIBITION",
+   "forms": [
+    "exhibition"
+   ],
+   "source_label": "pk-hfad-1_exhibition"
+  },
+  {
+   "id": "EXTRAVAGANT",
+   "forms": [
+    "extravagant",
+    "wasteful spending",
+    "waste of money",
+    "unnecessary expense"
+   ],
+   "source_label": "pk-hfad-1_extravagant"
+  },
+  {
+   "id": "FACTORY",
+   "forms": [
+    "factory"
+   ],
+   "source_label": "pk-hfad-1_factory"
+  },
+  {
+   "id": "FAIL",
+   "forms": [
+    "fail",
+    "failed",
+    "failure"
+   ],
+   "source_label": "pk-hfad-1_fail"
+  },
+  {
+   "id": "FAISAL-MOSQUE",
+   "forms": [
+    "faisal mosque",
+    "faisal masjid"
+   ],
+   "source_label": "pk-hfad-1_faisal-mosque"
+  },
+  {
+   "id": "FAISALABAD",
+   "forms": [
+    "faisalabad"
+   ],
+   "source_label": "pk-hfad-1_faisalabad"
+  },
+  {
+   "id": "FAITH",
+   "forms": [
+    "faith",
+    "belief"
+   ],
+   "source_label": "pk-hfad-1_faith"
+  },
+  {
+   "id": "FAJR",
+   "forms": [
+    "fajr",
+    "fajar"
+   ],
+   "source_label": "pk-hfad-1_fajr"
+  },
+  {
+   "id": "FAMILY",
+   "forms": [
+    "family"
+   ],
+   "source_label": "pk-hfad-1_family"
+  },
+  {
+   "id": "FAR",
+   "forms": [
+    "far",
+    "distant",
+    "away",
+    "far away"
+   ],
+   "source_label": "pk-hfad-1_far"
+  },
+  {
+   "id": "FARMER",
+   "forms": [
+    "farmer"
+   ],
+   "source_label": "pk-hfad-1_farmer"
+  },
+  {
+   "id": "FASHION",
+   "forms": [
+    "fashion"
+   ],
+   "source_label": "pk-hfad-1_fashion"
+  },
+  {
+   "id": "FASHIONABLE",
+   "forms": [
+    "fashionable"
+   ],
+   "source_label": "pk-hfad-1_fashionable"
+  },
+  {
+   "id": "FASTING",
+   "forms": [
+    "fasting"
+   ],
+   "source_label": "pk-hfad-1_fasting"
+  },
+  {
+   "id": "FATE",
+   "forms": [
+    "fate",
+    "luck"
+   ],
+   "source_label": "pk-hfad-1_fate"
+  },
+  {
+   "id": "FEARSOME",
+   "forms": [
+    "fearsome",
+    "scary",
+    "terrifying",
+    "frightening",
+    "horrifying"
+   ],
+   "source_label": "pk-hfad-1_fearsome"
+  },
+  {
+   "id": "FEAST",
+   "forms": [
+    "feast"
+   ],
+   "source_label": "pk-hfad-1_feast"
+  },
+  {
+   "id": "FEBRUARY",
+   "forms": [
+    "february"
+   ],
+   "source_label": "pk-hfad-1_february"
+  },
+  {
+   "id": "FEMININE",
+   "forms": [
+    "feminine"
+   ],
+   "source_label": "pk-hfad-1_feminine"
+  },
+  {
+   "id": "FEW",
+   "forms": [
+    "few",
+    "some"
+   ],
+   "source_label": "pk-hfad-1_few"
+  },
+  {
+   "id": "FIGHTER-JET",
+   "forms": [
+    "fighter jet",
+    "military aircraft"
+   ],
+   "source_label": "pk-hfad-1_fighter-jet"
+  },
+  {
+   "id": "FINAL",
+   "forms": [
+    "final"
+   ],
+   "source_label": "pk-hfad-1_final"
+  },
+  {
+   "id": "FIND",
+   "forms": [
+    "find"
+   ],
+   "source_label": "pk-hfad-1_find"
+  },
+  {
+   "id": "FIRST",
+   "forms": [
+    "first"
+   ],
+   "source_label": "pk-hfad-1_first"
+  },
+  {
+   "id": "FISH",
+   "forms": [
+    "fish"
+   ],
+   "source_label": "pk-hfad-1_fish"
+  },
+  {
+   "id": "FIT",
+   "forms": [
+    "fit",
+    "fitness"
+   ],
+   "source_label": "pk-hfad-1_fit"
+  },
+  {
+   "id": "FIVE",
+   "forms": [
+    "5",
+    "five"
+   ],
+   "source_label": "pk-hfad-1_5"
+  },
+  {
+   "id": "FIVE-HUNDRED",
+   "forms": [
+    "500",
+    "five hundred"
+   ],
+   "source_label": "pk-hfad-1_500"
+  },
+  {
+   "id": "FLOUR",
+   "forms": [
+    "flour"
+   ],
+   "source_label": "pk-hfad-1_flour"
+  },
+  {
+   "id": "FLOWER",
+   "forms": [
+    "flower"
+   ],
+   "source_label": "pk-hfad-1_flower"
+  },
+  {
+   "id": "FOCUS",
+   "forms": [
+    "focus",
+    "consider",
+    "consideration",
+    "attention"
+   ],
+   "source_label": "pk-hfad-1_focus"
+  },
+  {
+   "id": "FOOL",
+   "forms": [
+    "fool",
+    "foolish",
+    "stupid",
+    "idiot",
+    "idiotic"
+   ],
+   "source_label": "pk-hfad-1_fool"
+  },
+  {
+   "id": "FORGIVE",
+   "forms": [
+    "forgive",
+    "forgiveness",
+    "pardon",
+    "amnesty",
+    "apology",
+    "apologize"
+   ],
+   "source_label": "pk-hfad-1_forgive"
+  },
+  {
+   "id": "FOUNDATION",
+   "forms": [
+    "foundation",
+    "basis"
+   ],
+   "source_label": "pk-hfad-1_foundation"
+  },
+  {
+   "id": "FOUNDER",
+   "forms": [
+    "founder",
+    "creator"
+   ],
+   "source_label": "pk-hfad-1_founder"
+  },
+  {
+   "id": "FOUR",
+   "forms": [
+    "4",
+    "four"
+   ],
+   "source_label": "pk-hfad-1_4"
+  },
+  {
+   "id": "FRAUD",
+   "forms": [
+    "fraud"
+   ],
+   "source_label": "pk-hfad-1_fraud"
+  },
+  {
+   "id": "FREEDOM",
+   "forms": [
+    "freedom",
+    "independence"
+   ],
+   "source_label": "pk-hfad-1_freedom"
+  },
+  {
+   "id": "FRIDAY",
+   "forms": [
+    "friday"
+   ],
+   "source_label": "pk-hfad-1_friday"
+  },
+  {
+   "id": "FRIEND",
+   "forms": [
+    "friend"
+   ],
+   "source_label": "pk-hfad-1_friend"
+  },
+  {
+   "id": "FROCK",
+   "forms": [
+    "frock"
+   ],
+   "source_label": "pk-hfad-1_frock"
+  },
+  {
+   "id": "FROG",
+   "forms": [
+    "frog",
+    "toad"
+   ],
+   "source_label": "pk-hfad-1_frog"
+  },
+  {
+   "id": "FROM",
+   "forms": [
+    "from"
+   ],
+   "source_label": "pk-hfad-1_from"
+  },
+  {
+   "id": "FRUIT",
+   "forms": [
+    "fruit",
+    "fruits"
+   ],
+   "source_label": "pk-hfad-1_fruit"
+  },
+  {
+   "id": "FUN",
+   "forms": [
+    "fun",
+    "entertaining",
+    "entertainment"
+   ],
+   "source_label": "pk-hfad-1_fun"
+  },
+  {
+   "id": "GANGSTER",
+   "forms": [
+    "gangster",
+    "rascal",
+    "bully",
+    "scoundrel"
+   ],
+   "source_label": "pk-hfad-1_gangster"
+  },
+  {
+   "id": "GARDEN",
+   "forms": [
+    "garden"
+   ],
+   "source_label": "pk-hfad-1_garden"
+  },
+  {
+   "id": "GARLIC",
+   "forms": [
+    "garlic"
+   ],
+   "source_label": "pk-hfad-1_garlic"
+  },
+  {
+   "id": "GINGER",
+   "forms": [
+    "ginger"
+   ],
+   "source_label": "pk-hfad-1_ginger"
+  },
+  {
+   "id": "GIRAFFE",
+   "forms": [
+    "giraffe"
+   ],
+   "source_label": "pk-hfad-1_giraffe"
+  },
+  {
+   "id": "GIRL",
+   "forms": [
+    "girl"
+   ],
+   "source_label": "pk-hfad-1_girl"
+  },
+  {
+   "id": "GIVE",
+   "forms": [
+    "give",
+    "given",
+    "gave"
+   ],
+   "source_label": "pk-hfad-1_give"
+  },
+  {
+   "id": "GOAT",
+   "forms": [
+    "goat"
+   ],
+   "source_label": "pk-hfad-1_goat"
+  },
+  {
+   "id": "GOAT-MEAT",
+   "forms": [
+    "goat meat",
+    "mutton"
+   ],
+   "source_label": "pk-hfad-1_goat-meat"
+  },
+  {
+   "id": "GOLD",
+   "forms": [
+    "gold",
+    "golden"
+   ],
+   "source_label": "pk-hfad-1_gold"
+  },
+  {
+   "id": "GOOD",
+   "forms": [
+    "good",
+    "great"
+   ],
+   "source_label": "pk-hfad-1_good"
+  },
+  {
+   "id": "GOVERNMENT",
+   "forms": [
+    "government",
+    "govt",
+    "governmental"
+   ],
+   "source_label": "pk-hfad-1_government"
+  },
+  {
+   "id": "GRAPE",
+   "forms": [
+    "grape",
+    "grapes"
+   ],
+   "source_label": "pk-hfad-1_grape"
+  },
+  {
+   "id": "GRAVEYARD",
+   "forms": [
+    "graveyard",
+    "cemetery"
+   ],
+   "source_label": "pk-hfad-1_graveyard"
+  },
+  {
+   "id": "GREED",
+   "forms": [
+    "greed",
+    "greedy"
+   ],
+   "source_label": "pk-hfad-1_greed"
+  },
+  {
+   "id": "GREEN-CHILLI",
+   "forms": [
+    "green chilli"
+   ],
+   "source_label": "pk-hfad-1_green-chilli"
+  },
+  {
+   "id": "GREY",
+   "forms": [
+    "grey",
+    "gray"
+   ],
+   "source_label": "pk-hfad-1_grey"
+  },
+  {
+   "id": "GUARDIANSHIP",
+   "forms": [
+    "guardianship",
+    "entrust",
+    "entrusted"
+   ],
+   "source_label": "pk-hfad-1_guardianship"
+  },
+  {
+   "id": "GUAVA",
+   "forms": [
+    "guava"
+   ],
+   "source_label": "pk-hfad-1_guava"
+  },
+  {
+   "id": "GUJARAT",
+   "forms": [
+    "gujarat"
+   ],
+   "source_label": "pk-hfad-1_gujarat"
+  },
+  {
+   "id": "GUJRANWALA",
+   "forms": [
+    "gujranwala"
+   ],
+   "source_label": "pk-hfad-1_gujranwala"
+  },
+  {
+   "id": "HABIT",
+   "forms": [
+    "habit",
+    "habitually"
+   ],
+   "source_label": "pk-hfad-1_habit"
+  },
+  {
+   "id": "HADITH",
+   "forms": [
+    "hadith"
+   ],
+   "source_label": "pk-hfad-1_hadith"
+  },
+  {
+   "id": "HAILSTORM",
+   "forms": [
+    "hailstorm"
+   ],
+   "source_label": "pk-hfad-1_hailstorm"
+  },
+  {
+   "id": "HAJJ",
+   "forms": [
+    "hajj",
+    "pilgrimage"
+   ],
+   "source_label": "pk-hfad-1_hajj"
+  },
+  {
+   "id": "HALF-AN-HOUR",
+   "forms": [
+    "half an hour",
+    "half hour"
+   ],
+   "source_label": "pk-hfad-1_half-an-hour"
+  },
+  {
+   "id": "HAPPINESS",
+   "forms": [
+    "happiness",
+    "happy",
+    "joy"
+   ],
+   "source_label": "pk-hfad-1_happiness"
+  },
+  {
+   "id": "HARD-WORK",
+   "forms": [
+    "hard work",
+    "hard worker",
+    "hardwork",
+    "hardworking"
+   ],
+   "source_label": "pk-hfad-1_hard-work"
+  },
+  {
+   "id": "HATE",
+   "forms": [
+    "hate",
+    "hatred",
+    "loathing",
+    "loathe"
+   ],
+   "source_label": "pk-hfad-1_hate"
+  },
+  {
+   "id": "HAZRAT-ABU-BAKR",
+   "forms": [
+    "hazrat abu bakr",
+    "hazrat abu bakr siddique",
+    "hazrat abubakr",
+    "abu bakr siddique"
+   ],
+   "source_label": "pk-hfad-1_hazrat-abu-bakr"
+  },
+  {
+   "id": "HAZRAT-ADAM",
+   "forms": [
+    "hazrat adam"
+   ],
+   "source_label": "pk-hfad-1_hazrat-adam"
+  },
+  {
+   "id": "HAZRAT-ALI",
+   "forms": [
+    "hazrat ali",
+    "hazrat ali ibn abi talib",
+    "imam ali"
+   ],
+   "source_label": "pk-hfad-1_hazrat-ali"
+  },
+  {
+   "id": "HAZRAT-HAWA",
+   "forms": [
+    "hazrat hawa"
+   ],
+   "source_label": "pk-hfad-1_eve(first-woman)"
+  },
+  {
+   "id": "HAZRAT-MOHAMMAD",
+   "forms": [
+    "hazrat mohammad",
+    "hazrat muhammad"
+   ],
+   "source_label": "pk-hfad-1_hazrat-muhammad"
+  },
+  {
+   "id": "HAZRAT-OMAR",
+   "forms": [
+    "hazrat omar",
+    "hazrat omar bin khattab",
+    "hazrat omer farooq",
+    "hazrat umer",
+    "hazrat umer bin khattab",
+    "hazrat umer farooq"
+   ],
+   "source_label": "pk-hfad-1_hazrat-omar"
+  },
+  {
+   "id": "HAZRAT-OSMAN",
+   "forms": [
+    "hazrat osman",
+    "hazrat uthman",
+    "hazrat usman",
+    "hazrat usman ghani"
+   ],
+   "source_label": "pk-hfad-1_hazrat-osman"
+  },
+  {
+   "id": "HEART-BROKEN",
+   "forms": [
+    "heart broken",
+    "broken heart",
+    "broken hearted",
+    "heartbroken",
+    "heartbreaking",
+    "heart breaking"
+   ],
+   "source_label": "pk-hfad-1_heart-broken"
+  },
+  {
+   "id": "HEAVEN",
+   "forms": [
+    "heaven",
+    "paradise"
+   ],
+   "source_label": "pk-hfad-1_heaven"
+  },
+  {
+   "id": "HELL",
+   "forms": [
+    "hell"
+   ],
+   "source_label": "pk-hfad-1_hell"
+  },
+  {
+   "id": "HELP",
+   "forms": [
+    "help",
+    "aid",
+    "assistance"
+   ],
+   "source_label": "pk-hfad-1_help"
+  },
+  {
+   "id": "HINDU",
+   "forms": [
+    "hindu"
+   ],
+   "source_label": "pk-hfad-1_hindu"
+  },
+  {
+   "id": "HOLIDAY",
+   "forms": [
+    "holiday",
+    "off time",
+    "time off",
+    "day off"
+   ],
+   "source_label": "pk-hfad-1_holiday"
+  },
+  {
+   "id": "HORSE",
+   "forms": [
+    "horse"
+   ],
+   "source_label": "pk-hfad-1_horse"
+  },
+  {
+   "id": "HOSPITAL",
+   "forms": [
+    "hospital"
+   ],
+   "source_label": "pk-hfad-1_hospital"
+  },
+  {
+   "id": "HOSTEL",
+   "forms": [
+    "hostel"
+   ],
+   "source_label": "pk-hfad-1_hostel"
+  },
+  {
+   "id": "HOT",
+   "forms": [
+    "hot",
+    "warm"
+   ],
+   "source_label": "pk-hfad-1_hot"
+  },
+  {
+   "id": "HOTEL",
+   "forms": [
+    "hotel"
+   ],
+   "source_label": "pk-hfad-1_hotel"
+  },
+  {
+   "id": "HOUR",
+   "forms": [
+    "hour"
+   ],
+   "source_label": "pk-hfad-2_hour"
+  },
+  {
+   "id": "HOUSE",
+   "forms": [
+    "house",
+    "home",
+    "residence"
+   ],
+   "source_label": "pk-hfad-1_house"
+  },
+  {
+   "id": "HURRY",
+   "forms": [
+    "hurry",
+    "early",
+    "haste",
+    "soon"
+   ],
+   "source_label": "pk-hfad-1_hurry"
+  },
+  {
+   "id": "ICECREAM",
+   "forms": [
+    "icecream",
+    "ice cream"
+   ],
+   "source_label": "pk-hfad-1_icecream"
+  },
+  {
+   "id": "IDENTITY-CARD",
+   "forms": [
+    "identity card",
+    "identification card",
+    "id card",
+    "cnic"
+   ],
+   "source_label": "pk-hfad-1_identity-card"
+  },
+  {
+   "id": "IGNORE",
+   "forms": [
+    "ignore",
+    "ignored",
+    "disregard"
+   ],
+   "source_label": "pk-hfad-1_ignore"
+  },
+  {
+   "id": "ILL",
+   "forms": [
+    "ill",
+    "sick"
+   ],
+   "source_label": "pk-hfad-1_ill"
+  },
+  {
+   "id": "ILLITERACY",
+   "forms": [
+    "illiteracy",
+    "illiterate",
+    "uneducated"
+   ],
+   "source_label": "pk-hfad-1_illiterate"
+  },
+  {
+   "id": "IMAM",
+   "forms": [
+    "imam"
+   ],
+   "source_label": "pk-hfad-1_imam"
+  },
+  {
+   "id": "IN",
+   "forms": [
+    "in",
+    "inside"
+   ],
+   "source_label": "pk-hfad-1_in"
+  },
+  {
+   "id": "INCLUDE",
+   "forms": [
+    "include",
+    "including",
+    "inclusive",
+    "included",
+    "contains",
+    "containing",
+    "contained",
+    "consist"
+   ],
+   "source_label": "pk-hfad-1_include"
+  },
+  {
+   "id": "INDEED",
+   "forms": [
+    "indeed",
+    "surely",
+    "definitely"
+   ],
+   "source_label": "pk-hfad-1_indeed"
+  },
+  {
+   "id": "INDIA",
+   "forms": [
+    "india",
+    "indian",
+    "hindustan"
+   ],
+   "source_label": "pk-hfad-1_india"
+  },
+  {
+   "id": "INFIDEL",
+   "forms": [
+    "infidel"
+   ],
+   "source_label": "pk-hfad-1_infidel"
+  },
+  {
+   "id": "INFORMATION",
+   "forms": [
+    "information",
+    "knowledge"
+   ],
+   "source_label": "pk-hfad-1_information"
+  },
+  {
+   "id": "INK",
+   "forms": [
+    "ink"
+   ],
+   "source_label": "pk-hfad-1_ink"
+  },
+  {
+   "id": "INTERESTING",
+   "forms": [
+    "interesting",
+    "interested",
+    "fondness"
+   ],
+   "source_label": "pk-hfad-1_interesting"
+  },
+  {
+   "id": "IRAN",
+   "forms": [
+    "iran",
+    "iranian"
+   ],
+   "source_label": "pk-hfad-1_iran"
+  },
+  {
+   "id": "IRAQ",
+   "forms": [
+    "iraq",
+    "iraqi"
+   ],
+   "source_label": "pk-hfad-1_iraq"
+  },
+  {
+   "id": "IRRIGATION",
+   "forms": [
+    "irrigation",
+    "irrigate"
+   ],
+   "source_label": "pk-hfad-1_irrigation"
+  },
+  {
+   "id": "IS",
+   "forms": [
+    "is"
+   ],
+   "source_label": "pk-hfad-1_is"
+  },
+  {
+   "id": "ISHA",
+   "forms": [
+    "isha"
+   ],
+   "source_label": "pk-hfad-1_isha"
+  },
+  {
+   "id": "ISLAMABAD",
+   "forms": [
+    "islamabad"
+   ],
+   "source_label": "pk-hfad-1_islamabad"
+  },
+  {
+   "id": "ISLAMIAT",
+   "forms": [
+    "islamiat",
+    "islamiyat"
+   ],
+   "source_label": "pk-hfad-1_islamiat"
+  },
+  {
+   "id": "IT",
+   "forms": [
+    "it",
+    "this"
+   ],
+   "source_label": "pk-hfad-1_it"
+  },
+  {
+   "id": "JAMUN",
+   "forms": [
+    "jamun",
+    "jambul",
+    "java plum"
+   ],
+   "source_label": "pk-hfad-1_jamun"
+  },
+  {
+   "id": "JAPAN",
+   "forms": [
+    "japan",
+    "japanese"
+   ],
+   "source_label": "pk-hfad-1_japan"
+  },
+  {
+   "id": "JEANS-PANTS",
+   "forms": [
+    "jeans pants",
+    "denim pants",
+    "jeans"
+   ],
+   "source_label": "pk-hfad-1_jeans-pants"
+  },
+  {
+   "id": "JHELUM",
+   "forms": [
+    "jhelum"
+   ],
+   "source_label": "pk-hfad-1_jhelum"
+  },
+  {
+   "id": "JIHAD",
+   "forms": [
+    "jihad"
+   ],
+   "source_label": "pk-hfad-1_jihad"
+  },
+  {
+   "id": "JOB",
+   "forms": [
+    "job",
+    "duty"
+   ],
+   "source_label": "pk-hfad-1_duty"
+  },
+  {
+   "id": "JOKE",
+   "forms": [
+    "joke"
+   ],
+   "source_label": "pk-hfad-1_joke"
+  },
+  {
+   "id": "JUICE",
+   "forms": [
+    "juice"
+   ],
+   "source_label": "pk-hfad-1_juice"
+  },
+  {
+   "id": "JUNE",
+   "forms": [
+    "june"
+   ],
+   "source_label": "pk-hfad-1_june"
+  },
+  {
+   "id": "JUNGLE",
+   "forms": [
+    "jungle",
+    "forest"
+   ],
+   "source_label": "pk-hfad-1_jungle"
+  },
+  {
+   "id": "KALMA-CHOWK",
+   "forms": [
+    "kalma chowk"
+   ],
+   "source_label": "pk-hfad-1_kalma-chowk"
+  },
+  {
+   "id": "KALMAH",
+   "forms": [
+    "kalmah"
+   ],
+   "source_label": "pk-hfad-1_kalmah"
+  },
+  {
+   "id": "KAMEEZ",
+   "forms": [
+    "kameez"
+   ],
+   "source_label": "pk-hfad-1_kameez"
+  },
+  {
+   "id": "KEBAB",
+   "forms": [
+    "kebab"
+   ],
+   "source_label": "pk-hfad-1_kebab"
+  },
+  {
+   "id": "KHYBER-PAKHTUNKHWA",
+   "forms": [
+    "khyber pakhtunkhwa"
+   ],
+   "source_label": "pk-hfad-1_khyber-pakhtunkhwa"
+  },
+  {
+   "id": "LABORER",
+   "forms": [
+    "laborer",
+    "labourer"
+   ],
+   "source_label": "pk-hfad-1_laborer"
+  },
+  {
+   "id": "LAHORE",
+   "forms": [
+    "lahore"
+   ],
+   "source_label": "pk-hfad-1_lahore"
+  },
+  {
+   "id": "LAW",
+   "forms": [
+    "law",
+    "legal"
+   ],
+   "source_label": "pk-hfad-1_law"
+  },
+  {
+   "id": "LAWYER",
+   "forms": [
+    "lawyer",
+    "attorney"
+   ],
+   "source_label": "pk-hfad-1_lawyer"
+  },
+  {
+   "id": "LAZY",
+   "forms": [
+    "lazy",
+    "laziness",
+    "lazily"
+   ],
+   "source_label": "pk-hfad-1_lazy"
+  },
+  {
+   "id": "LEMON",
+   "forms": [
+    "lemon"
+   ],
+   "source_label": "pk-hfad-1_lemon"
+  },
+  {
+   "id": "LENTIL",
+   "forms": [
+    "lentil",
+    "lentils"
+   ],
+   "source_label": "pk-hfad-1_lentil"
+  },
+  {
+   "id": "LIAR",
+   "forms": [
+    "liar",
+    "untruth",
+    "falsehood"
+   ],
+   "source_label": "pk-hfad-1_untruth"
+  },
+  {
+   "id": "LIBERATE",
+   "forms": [
+    "liberate",
+    "liberated",
+    "freed"
+   ],
+   "source_label": "pk-hfad-1_free(at-liberty)"
+  },
+  {
+   "id": "LIBRARY",
+   "forms": [
+    "library"
+   ],
+   "source_label": "pk-hfad-1_library"
+  },
+  {
+   "id": "LIMESTONE",
+   "forms": [
+    "limestone"
+   ],
+   "source_label": "pk-hfad-1_limestone"
+  },
+  {
+   "id": "LION",
+   "forms": [
+    "lion",
+    "lioness"
+   ],
+   "source_label": "pk-hfad-1_lion"
+  },
+  {
+   "id": "LOAN",
+   "forms": [
+    "loan",
+    "debt",
+    "borrow"
+   ],
+   "source_label": "pk-hfad-1_loan"
+  },
+  {
+   "id": "MAGHRIB",
+   "forms": [
+    "maghrib"
+   ],
+   "source_label": "pk-hfad-1_maghrib"
+  },
+  {
+   "id": "MAKE",
+   "forms": [
+    "make",
+    "made",
+    "create",
+    "created",
+    "become",
+    "built",
+    "build",
+    "manufacture",
+    "manufactured",
+    "construct",
+    "constructed"
+   ],
+   "source_label": "pk-hfad-1_make"
+  },
+  {
+   "id": "MALE",
+   "forms": [
+    "male",
+    "manly"
+   ],
+   "source_label": "pk-hfad-1_male"
+  },
+  {
+   "id": "MANGO",
+   "forms": [
+    "mango",
+    "mangos",
+    "mangoes"
+   ],
+   "source_label": "pk-hfad-1_mango"
+  },
+  {
+   "id": "MARKET",
+   "forms": [
+    "market"
+   ],
+   "source_label": "pk-hfad-1_market"
+  },
+  {
+   "id": "MASCULINE",
+   "forms": [
+    "masculine"
+   ],
+   "source_label": "pk-hfad-1_masculine"
+  },
+  {
+   "id": "MATERNAL-GRANDFATHER",
+   "forms": [
+    "maternal grandfather"
+   ],
+   "source_label": "pk-hfad-1_maternal-grandfather"
+  },
+  {
+   "id": "MATERNAL-GRANDMOTHER",
+   "forms": [
+    "maternal grandmother"
+   ],
+   "source_label": "pk-hfad-1_maternal-grandmother"
+  },
+  {
+   "id": "ME",
+   "forms": [
+    "me"
+   ],
+   "source_label": "pk-hfad-1_me"
+  },
+  {
+   "id": "MEDICATION",
+   "forms": [
+    "medication"
+   ],
+   "source_label": "pk-hfad-1_medication"
+  },
+  {
+   "id": "MELON",
+   "forms": [
+    "melon"
+   ],
+   "source_label": "pk-hfad-1_melon"
+  },
+  {
+   "id": "MERCY",
+   "forms": [
+    "mercy"
+   ],
+   "source_label": "pk-hfad-1_mercy"
+  },
+  {
+   "id": "METER-ROD",
+   "forms": [
+    "meter rod"
+   ],
+   "source_label": "pk-hfad-1_meter-rod"
+  },
+  {
+   "id": "MIDDLE",
+   "forms": [
+    "middle",
+    "center",
+    "centre",
+    "between"
+   ],
+   "source_label": "pk-hfad-1_middle"
+  },
+  {
+   "id": "MILK",
+   "forms": [
+    "milk"
+   ],
+   "source_label": "pk-hfad-1_milk"
+  },
+  {
+   "id": "MINAR-E-PAKISTAN",
+   "forms": [
+    "minar e pakistan",
+    "minar-e-pakistan"
+   ],
+   "source_label": "pk-hfad-1_minar-e-pakistan"
+  },
+  {
+   "id": "MISER",
+   "forms": [
+    "miser",
+    "pinchpenny",
+    "stingy"
+   ],
+   "source_label": "pk-hfad-1_miser"
+  },
+  {
+   "id": "MONKEY",
+   "forms": [
+    "monkey"
+   ],
+   "source_label": "pk-hfad-1_monkey"
+  },
+  {
+   "id": "MONOTHEISM",
+   "forms": [
+    "monotheism",
+    "monotheistic"
+   ],
+   "source_label": "pk-hfad-1_monotheism"
+  },
+  {
+   "id": "MONTH",
+   "forms": [
+    "month",
+    "monthly"
+   ],
+   "source_label": "pk-hfad-1_month"
+  },
+  {
+   "id": "MOON",
+   "forms": [
+    "moon",
+    "lunar"
+   ],
+   "source_label": "pk-hfad-1_moon"
+  },
+  {
+   "id": "MORNING",
+   "forms": [
+    "morning"
+   ],
+   "source_label": "pk-hfad-1_morning"
+  },
+  {
+   "id": "MOSQUE",
+   "forms": [
+    "mosque",
+    "masjid"
+   ],
+   "source_label": "pk-hfad-1_mosque"
+  },
+  {
+   "id": "MOTHER",
+   "forms": [
+    "mother",
+    "mom",
+    "mama",
+    "mommy"
+   ],
+   "source_label": "pk-hfad-1_mother"
+  },
+  {
+   "id": "MOTORCYCLE",
+   "forms": [
+    "motorcycle",
+    "motorbike"
+   ],
+   "source_label": "pk-hfad-1_motorcycle"
+  },
+  {
+   "id": "MOUNTAIN",
+   "forms": [
+    "mountain",
+    "mountains",
+    "hills",
+    "hilly",
+    "mountainous"
+   ],
+   "source_label": "pk-hfad-1_mountain"
+  },
+  {
+   "id": "MOVIE",
+   "forms": [
+    "movie"
+   ],
+   "source_label": "pk-hfad-1_movie"
+  },
+  {
+   "id": "MULTAN",
+   "forms": [
+    "multan"
+   ],
+   "source_label": "pk-hfad-1_multan"
+  },
+  {
+   "id": "MURREE",
+   "forms": [
+    "murree"
+   ],
+   "source_label": "pk-hfad-1_murree"
+  },
+  {
+   "id": "MUSEUM",
+   "forms": [
+    "museum",
+    "historic sites",
+    "historic places"
+   ],
+   "source_label": "pk-hfad-1_museum"
+  },
+  {
+   "id": "MUSLIM",
+   "forms": [
+    "muslim",
+    "muslims"
+   ],
+   "source_label": "pk-hfad-1_muslim"
+  },
+  {
+   "id": "NAAN",
+   "forms": [
+    "naan"
+   ],
+   "source_label": "pk-hfad-1_naan"
+  },
+  {
+   "id": "NAME",
+   "forms": [
+    "name",
+    "named"
+   ],
+   "source_label": "pk-hfad-1_name"
+  },
+  {
+   "id": "NAWAB",
+   "forms": [
+    "nawab"
+   ],
+   "source_label": "pk-hfad-1_nawab"
+  },
+  {
+   "id": "NEAR",
+   "forms": [
+    "near",
+    "nearby"
+   ],
+   "source_label": "pk-hfad-1_near"
+  },
+  {
+   "id": "NECESSARY",
+   "forms": [
+    "necessary",
+    "essential",
+    "important"
+   ],
+   "source_label": "pk-hfad-1_necessary"
+  },
+  {
+   "id": "NEIGHBORS",
+   "forms": [
+    "neighbors",
+    "neighbor",
+    "neighborhood",
+    "neighbours",
+    "neighbour",
+    "neighbourhood"
+   ],
+   "source_label": "pk-hfad-1_neighbors"
+  },
+  {
+   "id": "NEW",
+   "forms": [
+    "new",
+    "latest"
+   ],
+   "source_label": "pk-hfad-1_new"
+  },
+  {
+   "id": "NEWSPAPER",
+   "forms": [
+    "newspaper"
+   ],
+   "source_label": "pk-hfad-1_newspaper"
+  },
+  {
+   "id": "NEXT",
+   "forms": [
+    "next",
+    "front",
+    "forward",
+    "ahead"
+   ],
+   "source_label": "pk-hfad-1_next"
+  },
+  {
+   "id": "NIGHT",
+   "forms": [
+    "night"
+   ],
+   "source_label": "pk-hfad-1_night"
+  },
+  {
+   "id": "NINE",
+   "forms": [
+    "9",
+    "nine"
+   ],
+   "source_label": "pk-hfad-1_9"
+  },
+  {
+   "id": "NO",
+   "forms": [
+    "no",
+    "not"
+   ],
+   "source_label": "pk-hfad-1_not"
+  },
+  {
+   "id": "NOISE",
+   "forms": [
+    "noise",
+    "noisy"
+   ],
+   "source_label": "pk-hfad-1_noise"
+  },
+  {
+   "id": "NONSENSE",
+   "forms": [
+    "nonsense",
+    "senseless",
+    "absurd"
+   ],
+   "source_label": "pk-hfad-1_nonsense"
+  },
+  {
+   "id": "NOODLES",
+   "forms": [
+    "noodles"
+   ],
+   "source_label": "pk-hfad-1_noodles"
+  },
+  {
+   "id": "NOTEBOOK",
+   "forms": [
+    "notebook"
+   ],
+   "source_label": "pk-hfad-1_notebook"
+  },
+  {
+   "id": "OBEDIENCE",
+   "forms": [
+    "obedience",
+    "obedient",
+    "comply",
+    "obey"
+   ],
+   "source_label": "pk-hfad-1_obedience"
+  },
+  {
+   "id": "OCTOBER",
+   "forms": [
+    "october"
+   ],
+   "source_label": "pk-hfad-1_o(single-handed-letter)"
+  },
+  {
+   "id": "OFFENDED",
+   "forms": [
+    "offended",
+    "annoyed"
+   ],
+   "source_label": "pk-hfad-1_angry(displeased)"
+  },
+  {
+   "id": "OFFICE",
+   "forms": [
+    "office",
+    "workplace"
+   ],
+   "source_label": "pk-hfad-1_office"
+  },
+  {
+   "id": "OKRA",
+   "forms": [
+    "okra",
+    "lady finger"
+   ],
+   "source_label": "pk-hfad-1_okra"
+  },
+  {
+   "id": "OLD-MAN",
+   "forms": [
+    "old man",
+    "elderly man"
+   ],
+   "source_label": "pk-hfad-1_old-man"
+  },
+  {
+   "id": "OLD-WOMAN",
+   "forms": [
+    "old woman",
+    "elderly woman"
+   ],
+   "source_label": "pk-hfad-1_old-woman"
+  },
+  {
+   "id": "ONE",
+   "forms": [
+    "1",
+    "one",
+    "an"
+   ],
+   "source_label": "pk-hfad-1_1"
+  },
+  {
+   "id": "ONE-CRORE",
+   "forms": [
+    "10000000",
+    "one crore"
+   ],
+   "source_label": "pk-hfad-1_10000000"
+  },
+  {
+   "id": "ONE-HUNDRED",
+   "forms": [
+    "100",
+    "one hundred",
+    "a hundred"
+   ],
+   "source_label": "pk-hfad-1_100"
+  },
+  {
+   "id": "ONE-LAKH",
+   "forms": [
+    "100000",
+    "one lakh"
+   ],
+   "source_label": "pk-hfad-1_100000"
+  },
+  {
+   "id": "ONE-THOUSAND",
+   "forms": [
+    "1000",
+    "one thousand",
+    "a thousand"
+   ],
+   "source_label": "pk-hfad-1_1000"
+  },
+  {
+   "id": "ONION",
+   "forms": [
+    "onion"
+   ],
+   "source_label": "pk-hfad-1_onion"
+  },
+  {
+   "id": "OWL",
+   "forms": [
+    "owl"
+   ],
+   "source_label": "pk-hfad-1_owl"
+  },
+  {
+   "id": "OWNER",
+   "forms": [
+    "owner",
+    "boss"
+   ],
+   "source_label": "pk-hfad-1_owner"
+  },
+  {
+   "id": "PAJAMAS",
+   "forms": [
+    "pajamas"
+   ],
+   "source_label": "pk-hfad-1_trousers"
+  },
+  {
+   "id": "PAK-STUDY",
+   "forms": [
+    "pak study",
+    "pak studies",
+    "pakistan studies"
+   ],
+   "source_label": "pk-hfad-1_pakistan-studies"
+  },
+  {
+   "id": "PAPA",
+   "forms": [
+    "papa",
+    "father",
+    "dad",
+    "daddy"
+   ],
+   "source_label": "pk-hfad-1_papa"
+  },
+  {
+   "id": "PARROT",
+   "forms": [
+    "parrot"
+   ],
+   "source_label": "pk-hfad-1_parrot"
+  },
+  {
+   "id": "PATERNAL-GRANDFATHER",
+   "forms": [
+    "paternal grandfather"
+   ],
+   "source_label": "pk-hfad-1_paternal-grandfather"
+  },
+  {
+   "id": "PATERNAL-GRANDMOTHER",
+   "forms": [
+    "paternal grandmother"
+   ],
+   "source_label": "pk-hfad-1_paternal-grandmother"
+  },
+  {
+   "id": "PEACOCK",
+   "forms": [
+    "peacock"
+   ],
+   "source_label": "pk-hfad-1_peacock"
+  },
+  {
+   "id": "PEN",
+   "forms": [
+    "pen"
+   ],
+   "source_label": "pk-hfad-1_pen"
+  },
+  {
+   "id": "PENALTY",
+   "forms": [
+    "penalty"
+   ],
+   "source_label": "pk-hfad-1_penalty"
+  },
+  {
+   "id": "PENCIL",
+   "forms": [
+    "pencil"
+   ],
+   "source_label": "pk-hfad-1_pencil"
+  },
+  {
+   "id": "PEOPLE",
+   "forms": [
+    "people"
+   ],
+   "source_label": "pk-hfad-1_people"
+  },
+  {
+   "id": "PERHAPS",
+   "forms": [
+    "perhaps",
+    "maybe"
+   ],
+   "source_label": "pk-hfad-1_perhaps"
+  },
+  {
+   "id": "PESHAWAR",
+   "forms": [
+    "peshawar"
+   ],
+   "source_label": "pk-hfad-1_peshawar"
+  },
+  {
+   "id": "PHOTO",
+   "forms": [
+    "photo",
+    "photograph",
+    "picture",
+    "image"
+   ],
+   "source_label": "pk-hfad-1_photo"
+  },
+  {
+   "id": "PHYSICIAN",
+   "forms": [
+    "physician",
+    "therapist"
+   ],
+   "source_label": "pk-hfad-1_doctor(physician)"
+  },
+  {
+   "id": "PIGEON",
+   "forms": [
+    "pigeon"
+   ],
+   "source_label": "pk-hfad-1_pigeon"
+  },
+  {
+   "id": "PINEAPPLE",
+   "forms": [
+    "pineapple"
+   ],
+   "source_label": "pk-hfad-1_pineapple"
+  },
+  {
+   "id": "PINK",
+   "forms": [
+    "pink"
+   ],
+   "source_label": "pk-hfad-1_pink"
+  },
+  {
+   "id": "PLACE",
+   "forms": [
+    "place",
+    "location",
+    "position",
+    "area",
+    "locality"
+   ],
+   "source_label": "pk-hfad-1_place"
+  },
+  {
+   "id": "PLANTS",
+   "forms": [
+    "plants"
+   ],
+   "source_label": "pk-hfad-1_plants"
+  },
+  {
+   "id": "PLEASANT",
+   "forms": [
+    "pleasant",
+    "pleasing",
+    "delightful"
+   ],
+   "source_label": "pk-hfad-1_pleasant"
+  },
+  {
+   "id": "PLURAL",
+   "forms": [
+    "plural"
+   ],
+   "source_label": "pk-hfad-1_plural"
+  },
+  {
+   "id": "POET",
+   "forms": [
+    "poet",
+    "poetess",
+    "poetry"
+   ],
+   "source_label": "pk-hfad-1_poet"
+  },
+  {
+   "id": "POLICE-MAN",
+   "forms": [
+    "police man",
+    "police woman",
+    "police officer",
+    "policeman",
+    "sepoy"
+   ],
+   "source_label": "pk-hfad-1_police-officer"
+  },
+  {
+   "id": "POMEGRANATE",
+   "forms": [
+    "pomegranate"
+   ],
+   "source_label": "pk-hfad-1_pomegranate"
+  },
+  {
+   "id": "POPULATION",
+   "forms": [
+    "population"
+   ],
+   "source_label": "pk-hfad-1_population"
+  },
+  {
+   "id": "POTATO",
+   "forms": [
+    "potato"
+   ],
+   "source_label": "pk-hfad-1_potato"
+  },
+  {
+   "id": "POVERTY",
+   "forms": [
+    "poverty",
+    "penniless",
+    "impoverished"
+   ],
+   "source_label": "pk-hfad-1_poverty"
+  },
+  {
+   "id": "PREACH",
+   "forms": [
+    "preach",
+    "preaching",
+    "preachment"
+   ],
+   "source_label": "pk-hfad-1_preach"
+  },
+  {
+   "id": "PRIDE",
+   "forms": [
+    "pride",
+    "proud"
+   ],
+   "source_label": "pk-hfad-1_proud"
+  },
+  {
+   "id": "PRINCIPAL",
+   "forms": [
+    "principal"
+   ],
+   "source_label": "pk-hfad-1_principal"
+  },
+  {
+   "id": "PRINCIPLE",
+   "forms": [
+    "principle"
+   ],
+   "source_label": "pk-hfad-1_principle"
+  },
+  {
+   "id": "PROCESSION",
+   "forms": [
+    "procession",
+    "parade"
+   ],
+   "source_label": "pk-hfad-1_procession"
+  },
+  {
+   "id": "PROGRAMME",
+   "forms": [
+    "programme",
+    "program",
+    "programed"
+   ],
+   "source_label": "pk-hfad-1_program"
+  },
+  {
+   "id": "PROMISE",
+   "forms": [
+    "promise",
+    "promised",
+    "pledge",
+    "pledged"
+   ],
+   "source_label": "pk-hfad-1_promise"
+  },
+  {
+   "id": "PROPHET",
+   "forms": [
+    "prophet"
+   ],
+   "source_label": "pk-hfad-1_prophet"
+  },
+  {
+   "id": "PROVINCE",
+   "forms": [
+    "province",
+    "provincial"
+   ],
+   "source_label": "pk-hfad-1_province"
+  },
+  {
+   "id": "PUNCTUALITY",
+   "forms": [
+    "punctuality",
+    "punctual"
+   ],
+   "source_label": "pk-hfad-1_punctuality"
+  },
+  {
+   "id": "PUNISH",
+   "forms": [
+    "punish",
+    "punishment"
+   ],
+   "source_label": "pk-hfad-1_punish"
+  },
+  {
+   "id": "PUNJAB",
+   "forms": [
+    "punjab"
+   ],
+   "source_label": "pk-hfad-1_punjab"
+  },
+  {
+   "id": "PURPLE",
+   "forms": [
+    "purple"
+   ],
+   "source_label": "pk-hfad-1_purple"
+  },
+  {
+   "id": "PURPOSE",
+   "forms": [
+    "purpose",
+    "intention"
+   ],
+   "source_label": "pk-hfad-1_purpose"
+  },
+  {
+   "id": "QUAID-E-AZAM",
+   "forms": [
+    "quaid-e-azam",
+    "quaid e azam",
+    "muhammad ali jinnah",
+    "quaid e azam muhammad ali jinnah",
+    "quaid-e-azam muhammad ali jinnah"
+   ],
+   "source_label": "pk-hfad-1_quaid-e-azam"
+  },
+  {
+   "id": "QUICK",
+   "forms": [
+    "quick",
+    "quickly",
+    "speedy",
+    "rapidly",
+    "swiftly"
+   ],
+   "source_label": "pk-hfad-1_quick"
+  },
+  {
+   "id": "QURAN",
+   "forms": [
+    "quran",
+    "koran",
+    "holy quran",
+    "qur'an",
+    "holy qur'an",
+    "quranic"
+   ],
+   "source_label": "pk-hfad-1_quran"
+  },
+  {
+   "id": "RADISH",
+   "forms": [
+    "radish"
+   ],
+   "source_label": "pk-hfad-1_radish"
+  },
+  {
+   "id": "RAIN",
+   "forms": [
+    "rain",
+    "rained",
+    "rainy",
+    "raining",
+    "rainfall"
+   ],
+   "source_label": "pk-hfad-1_rain"
+  },
+  {
+   "id": "RAINBOW",
+   "forms": [
+    "rainbow"
+   ],
+   "source_label": "pk-hfad-1_rainbow"
+  },
+  {
+   "id": "RAT",
+   "forms": [
+    "rat",
+    "mouse"
+   ],
+   "source_label": "pk-hfad-1_rat"
+  },
+  {
+   "id": "REBELLION",
+   "forms": [
+    "rebellion",
+    "rebelliousness",
+    "rebel",
+    "revolt",
+    "mutiny"
+   ],
+   "source_label": "pk-hfad-1_rebellion"
+  },
+  {
+   "id": "RECONCILE",
+   "forms": [
+    "reconcile",
+    "reconciled",
+    "reconciliation"
+   ],
+   "source_label": "pk-hfad-1_reconcile"
+  },
+  {
+   "id": "RED",
+   "forms": [
+    "red"
+   ],
+   "source_label": "pk-hfad-1_red"
+  },
+  {
+   "id": "RED-CHILLI",
+   "forms": [
+    "red chilli"
+   ],
+   "source_label": "pk-hfad-1_red-chilli"
+  },
+  {
+   "id": "RELAX",
+   "forms": [
+    "relax",
+    "relaxed",
+    "relaxing",
+    "rested",
+    "resting"
+   ],
+   "source_label": "pk-hfad-1_relax"
+  },
+  {
+   "id": "RESPECT",
+   "forms": [
+    "respect",
+    "respectful"
+   ],
+   "source_label": "pk-hfad-1_respect"
+  },
+  {
+   "id": "RESPONSIBLE",
+   "forms": [
+    "responsible",
+    "responsibility",
+    "responsibly"
+   ],
+   "source_label": "pk-hfad-1_responsible"
+  },
+  {
+   "id": "RESTAURANT",
+   "forms": [
+    "restaurant"
+   ],
+   "source_label": "pk-hfad-1_restaurant"
+  },
+  {
+   "id": "RESULT",
+   "forms": [
+    "result"
+   ],
+   "source_label": "pk-hfad-1_result"
+  },
+  {
+   "id": "RICE",
+   "forms": [
+    "rice"
+   ],
+   "source_label": "pk-hfad-1_rice"
+  },
+  {
+   "id": "RICKSHAW",
+   "forms": [
+    "rickshaw",
+    "chingchi"
+   ],
+   "source_label": "pk-hfad-1_rickshaw"
+  },
+  {
+   "id": "RIVER",
+   "forms": [
+    "river"
+   ],
+   "source_label": "pk-hfad-1_river"
+  },
+  {
+   "id": "ROAD",
+   "forms": [
+    "road"
+   ],
+   "source_label": "pk-hfad-1_road"
+  },
+  {
+   "id": "ROTI",
+   "forms": [
+    "roti",
+    "chapati"
+   ],
+   "source_label": "pk-hfad-1_roti"
+  },
+  {
+   "id": "RUMOR",
+   "forms": [
+    "rumor",
+    "rumour"
+   ],
+   "source_label": "pk-hfad-1_rumor"
+  },
+  {
+   "id": "SALAT",
+   "forms": [
+    "salat",
+    "namaz"
+   ],
+   "source_label": "pk-hfad-1_salat"
+  },
+  {
+   "id": "SALT",
+   "forms": [
+    "salt",
+    "salty",
+    "salted"
+   ],
+   "source_label": "pk-hfad-1_salt"
+  },
+  {
+   "id": "SAMOSA",
+   "forms": [
+    "samosa"
+   ],
+   "source_label": "pk-hfad-1_samosa"
+  },
+  {
+   "id": "SARGODHA",
+   "forms": [
+    "sargodha"
+   ],
+   "source_label": "pk-hfad-1_sargodha"
+  },
+  {
+   "id": "SATAN",
+   "forms": [
+    "satan",
+    "devil",
+    "iblis"
+   ],
+   "source_label": "pk-hfad-1_satan"
+  },
+  {
+   "id": "SATURDAY",
+   "forms": [
+    "saturday"
+   ],
+   "source_label": "pk-hfad-1_saturday"
+  },
+  {
+   "id": "SAUDI-ARABIA",
+   "forms": [
+    "saudi arabia",
+    "saudi arabian",
+    "saudi"
+   ],
+   "source_label": "pk-hfad-1_saudi-arabia"
+  },
+  {
+   "id": "SCARF",
+   "forms": [
+    "scarf",
+    "dupatta"
+   ],
+   "source_label": "pk-hfad-1_scarf"
+  },
+  {
+   "id": "SCHOOL",
+   "forms": [
+    "school"
+   ],
+   "source_label": "pk-hfad-1_school"
+  },
+  {
+   "id": "SCHOOL-CANTEEN",
+   "forms": [
+    "school canteen",
+    "school cafe",
+    "school cafeteria"
+   ],
+   "source_label": "pk-hfad-1_school-canteen"
+  },
+  {
+   "id": "SCIENCE",
+   "forms": [
+    "science",
+    "scientific"
+   ],
+   "source_label": "pk-hfad-1_science"
+  },
+  {
+   "id": "SEA",
+   "forms": [
+    "sea",
+    "ocean",
+    "marine"
+   ],
+   "source_label": "pk-hfad-1_sea"
+  },
+  {
+   "id": "SEARCH",
+   "forms": [
+    "search",
+    "searched",
+    "searching",
+    "investigate",
+    "scout"
+   ],
+   "source_label": "pk-hfad-1_search"
+  },
+  {
+   "id": "SECURITY-GUARD",
+   "forms": [
+    "security guard",
+    "watchman"
+   ],
+   "source_label": "pk-hfad-1_security-guard"
+  },
+  {
+   "id": "SELFISHNESS",
+   "forms": [
+    "selfishness",
+    "selfish"
+   ],
+   "source_label": "pk-hfad-1_selfishness"
+  },
+  {
+   "id": "SERVANT",
+   "forms": [
+    "servant",
+    "maid"
+   ],
+   "source_label": "pk-hfad-1_servant"
+  },
+  {
+   "id": "SEVEN",
+   "forms": [
+    "7",
+    "seven"
+   ],
+   "source_label": "pk-hfad-1_7"
+  },
+  {
+   "id": "SHADOW",
+   "forms": [
+    "shadow"
+   ],
+   "source_label": "pk-hfad-1_shadow"
+  },
+  {
+   "id": "SHAME",
+   "forms": [
+    "shame",
+    "shy",
+    "shyness"
+   ],
+   "source_label": "pk-hfad-1_shame"
+  },
+  {
+   "id": "SHARPENER",
+   "forms": [
+    "sharpener"
+   ],
+   "source_label": "pk-hfad-1_sharpener"
+  },
+  {
+   "id": "SHEIKHUPURA",
+   "forms": [
+    "sheikhupura"
+   ],
+   "source_label": "pk-hfad-1_sheikhupura"
+  },
+  {
+   "id": "SHIRT",
+   "forms": [
+    "shirt"
+   ],
+   "source_label": "pk-hfad-1_shirt"
+  },
+  {
+   "id": "SHOP",
+   "forms": [
+    "shop"
+   ],
+   "source_label": "pk-hfad-1_shop"
+  },
+  {
+   "id": "SIALKOT",
+   "forms": [
+    "sialkot"
+   ],
+   "source_label": "pk-hfad-1_sialkot"
+  },
+  {
+   "id": "SILVER",
+   "forms": [
+    "silver"
+   ],
+   "source_label": "pk-hfad-1_silver"
+  },
+  {
+   "id": "SIN",
+   "forms": [
+    "sin"
+   ],
+   "source_label": "pk-hfad-1_sin"
+  },
+  {
+   "id": "SINDH",
+   "forms": [
+    "sindh"
+   ],
+   "source_label": "pk-hfad-1_sindh"
+  },
+  {
+   "id": "SINGULAR",
+   "forms": [
+    "singular"
+   ],
+   "source_label": "pk-hfad-1_singular"
+  },
+  {
+   "id": "SISTER",
+   "forms": [
+    "sister"
+   ],
+   "source_label": "pk-hfad-1_sister"
+  },
+  {
+   "id": "SIX",
+   "forms": [
+    "6",
+    "six"
+   ],
+   "source_label": "pk-hfad-1_6"
+  },
+  {
+   "id": "SLIPPERS",
+   "forms": [
+    "slippers",
+    "sandals",
+    "shoes",
+    "shoe",
+    "boots"
+   ],
+   "source_label": "pk-hfad-1_slippers"
+  },
+  {
+   "id": "SNATCH",
+   "forms": [
+    "snatch",
+    "snatched"
+   ],
+   "source_label": "pk-hfad-1_snatch"
+  },
+  {
+   "id": "SOCIETY",
+   "forms": [
+    "society",
+    "social"
+   ],
+   "source_label": "pk-hfad-1_society"
+  },
+  {
+   "id": "SOLIDER",
+   "forms": [
+    "solider"
+   ],
+   "source_label": "pk-hfad-1_solider"
+  },
+  {
+   "id": "SON",
+   "forms": [
+    "son"
+   ],
+   "source_label": "pk-hfad-1_son"
+  },
+  {
+   "id": "SOUP",
+   "forms": [
+    "soup"
+   ],
+   "source_label": "pk-hfad-1_soup"
+  },
+  {
+   "id": "SPARROW",
+   "forms": [
+    "sparrow"
+   ],
+   "source_label": "pk-hfad-1_sparrow"
+  },
+  {
+   "id": "SPECTACLE",
+   "forms": [
+    "spectacle"
+   ],
+   "source_label": "pk-hfad-1_spectacle"
+  },
+  {
+   "id": "SPINACH",
+   "forms": [
+    "spinach"
+   ],
+   "source_label": "pk-hfad-1_spinach"
+  },
+  {
+   "id": "SPOILED",
+   "forms": [
+    "spoiled",
+    "ruined",
+    "defective",
+    "defect"
+   ],
+   "source_label": "pk-hfad-1_spoiled"
+  },
+  {
+   "id": "SPORTS",
+   "forms": [
+    "sports"
+   ],
+   "source_label": "pk-hfad-1_sports"
+  },
+  {
+   "id": "SPY",
+   "forms": [
+    "spy",
+    "spying"
+   ],
+   "source_label": "pk-hfad-1_spy"
+  },
+  {
+   "id": "STADIUM",
+   "forms": [
+    "stadium"
+   ],
+   "source_label": "pk-hfad-1_stadium"
+  },
+  {
+   "id": "STAFFROOM",
+   "forms": [
+    "staffroom",
+    "staff room"
+   ],
+   "source_label": "pk-hfad-1_staffroom"
+  },
+  {
+   "id": "STAPLER",
+   "forms": [
+    "stapler"
+   ],
+   "source_label": "pk-hfad-1_stapler"
+  },
+  {
+   "id": "STARS",
+   "forms": [
+    "stars"
+   ],
+   "source_label": "pk-hfad-1_stars"
+  },
+  {
+   "id": "START",
+   "forms": [
+    "start",
+    "started",
+    "starting",
+    "beginning",
+    "begin",
+    "begins",
+    "begun",
+    "began",
+    "initiate"
+   ],
+   "source_label": "pk-hfad-1_start"
+  },
+  {
+   "id": "STORM",
+   "forms": [
+    "storm",
+    "stormy",
+    "wind storm"
+   ],
+   "source_label": "pk-hfad-1_storm"
+  },
+  {
+   "id": "STORY",
+   "forms": [
+    "story",
+    "tale"
+   ],
+   "source_label": "pk-hfad-1_story"
+  },
+  {
+   "id": "STRAWBERRY",
+   "forms": [
+    "strawberry"
+   ],
+   "source_label": "pk-hfad-1_strawberry"
+  },
+  {
+   "id": "STREETS",
+   "forms": [
+    "streets",
+    "street"
+   ],
+   "source_label": "pk-hfad-1_streets"
+  },
+  {
+   "id": "STROLL",
+   "forms": [
+    "stroll",
+    "outing"
+   ],
+   "source_label": "pk-hfad-1_stroll"
+  },
+  {
+   "id": "STUBBORNNESS",
+   "forms": [
+    "stubbornness",
+    "stubborn",
+    "obstinacy"
+   ],
+   "source_label": "pk-hfad-1_stubbornness"
+  },
+  {
+   "id": "STUDENT",
+   "forms": [
+    "student",
+    "apprentice"
+   ],
+   "source_label": "pk-hfad-1_student"
+  },
+  {
+   "id": "SUDDEN",
+   "forms": [
+    "sudden",
+    "suddenly"
+   ],
+   "source_label": "pk-hfad-1_sudden"
+  },
+  {
+   "id": "SUGAR",
+   "forms": [
+    "sugar"
+   ],
+   "source_label": "pk-hfad-1_sugar"
+  },
+  {
+   "id": "SUGARCANE",
+   "forms": [
+    "sugarcane",
+    "sugar cane"
+   ],
+   "source_label": "pk-hfad-1_sugarcane"
+  },
+  {
+   "id": "SUGGESTION",
+   "forms": [
+    "suggestion",
+    "advice"
+   ],
+   "source_label": "pk-hfad-1_suggestion"
+  },
+  {
+   "id": "SUN",
+   "forms": [
+    "sun",
+    "solar",
+    "sunny"
+   ],
+   "source_label": "pk-hfad-1_sun"
+  },
+  {
+   "id": "SUNDAY",
+   "forms": [
+    "sunday"
+   ],
+   "source_label": "pk-hfad-1_sunday"
+  },
+  {
+   "id": "SWEETS",
+   "forms": [
+    "sweets"
+   ],
+   "source_label": "pk-hfad-1_sweets"
+  },
+  {
+   "id": "SYSTEM",
+   "forms": [
+    "system"
+   ],
+   "source_label": "pk-hfad-1_system"
+  },
+  {
+   "id": "TAX",
+   "forms": [
+    "tax",
+    "taxes",
+    "taxation"
+   ],
+   "source_label": "pk-hfad-1_tax"
+  },
+  {
+   "id": "TEA",
+   "forms": [
+    "tea"
+   ],
+   "source_label": "pk-hfad-1_tea"
+  },
+  {
+   "id": "TEACHER",
+   "forms": [
+    "teacher",
+    "instructor",
+    "professor",
+    "tutor"
+   ],
+   "source_label": "pk-hfad-1_teacher"
+  },
+  {
+   "id": "TELEVISION",
+   "forms": [
+    "television",
+    "tv"
+   ],
+   "source_label": "pk-hfad-1_tv"
+  },
+  {
+   "id": "TEN",
+   "forms": [
+    "10",
+    "ten"
+   ],
+   "source_label": "pk-hfad-1_10"
+  },
+  {
+   "id": "TEN-THOUSAND",
+   "forms": [
+    "10000",
+    "ten thousand"
+   ],
+   "source_label": "pk-hfad-1_10000"
+  },
+  {
+   "id": "THAT",
+   "forms": [
+    "that",
+    "he",
+    "she",
+    "they"
+   ],
+   "source_label": "pk-hfad-1_that"
+  },
+  {
+   "id": "THIEF",
+   "forms": [
+    "thief",
+    "theft"
+   ],
+   "source_label": "pk-hfad-1_thief"
+  },
+  {
+   "id": "THIRST",
+   "forms": [
+    "thirst",
+    "thirsty"
+   ],
+   "source_label": "pk-hfad-1_thirst"
+  },
+  {
+   "id": "THREE",
+   "forms": [
+    "3",
+    "three"
+   ],
+   "source_label": "pk-hfad-1_w(single-handed-letter)"
+  },
+  {
+   "id": "THURSDAY",
+   "forms": [
+    "thursday"
+   ],
+   "source_label": "pk-hfad-1_thursday"
+  },
+  {
+   "id": "TIME",
+   "forms": [
+    "time"
+   ],
+   "source_label": "pk-hfad-1_time"
+  },
+  {
+   "id": "TODAY",
+   "forms": [
+    "today"
+   ],
+   "source_label": "pk-hfad-1_today"
+  },
+  {
+   "id": "TOFFEE",
+   "forms": [
+    "toffee",
+    "candy",
+    "confectionery"
+   ],
+   "source_label": "pk-hfad-1_toffee"
+  },
+  {
+   "id": "TOMATO",
+   "forms": [
+    "tomato"
+   ],
+   "source_label": "pk-hfad-1_tomato"
+  },
+  {
+   "id": "TOMB",
+   "forms": [
+    "tomb",
+    "shrine"
+   ],
+   "source_label": "pk-hfad-1_tomb"
+  },
+  {
+   "id": "TOMORROW",
+   "forms": [
+    "tomorrow"
+   ],
+   "source_label": "pk-hfad-1_tomorrow"
+  },
+  {
+   "id": "TOOLS",
+   "forms": [
+    "tools",
+    "instruments"
+   ],
+   "source_label": "pk-hfad-1_tools"
+  },
+  {
+   "id": "TORTOISE",
+   "forms": [
+    "tortoise",
+    "turtle"
+   ],
+   "source_label": "pk-hfad-1_tortoise"
+  },
+  {
+   "id": "TRACTOR",
+   "forms": [
+    "tractor"
+   ],
+   "source_label": "pk-hfad-1_tractor"
+  },
+  {
+   "id": "TRANSFORM",
+   "forms": [
+    "transform",
+    "transformed",
+    "transforming",
+    "change",
+    "convert",
+    "converting",
+    "converted",
+    "replace",
+    "replaceing",
+    "changing",
+    "changed",
+    "conversion",
+    "replacement"
+   ],
+   "source_label": "pk-hfad-1_transform"
+  },
+  {
+   "id": "TREE",
+   "forms": [
+    "tree"
+   ],
+   "source_label": "pk-hfad-1_tree"
+  },
+  {
+   "id": "TROUBLE",
+   "forms": [
+    "trouble",
+    "problem"
+   ],
+   "source_label": "pk-hfad-1_trouble"
+  },
+  {
+   "id": "TRUE",
+   "forms": [
+    "true",
+    "truth",
+    "honest",
+    "honestly",
+    "honesty",
+    "truthful",
+    "truthfully"
+   ],
+   "source_label": "pk-hfad-1_true"
+  },
+  {
+   "id": "TRY",
+   "forms": [
+    "try",
+    "effort",
+    "endeavor",
+    "trying"
+   ],
+   "source_label": "pk-hfad-1_try"
+  },
+  {
+   "id": "TWO",
+   "forms": [
+    "2",
+    "two"
+   ],
+   "source_label": "pk-hfad-1_v(single-handed-letter)"
+  },
+  {
+   "id": "UNHAPPY",
+   "forms": [
+    "unhappy",
+    "sad",
+    "saddened",
+    "saddening",
+    "depression",
+    "depressed",
+    "depressing",
+    "sadness",
+    "sorrow",
+    "sorrowful"
+   ],
+   "source_label": "pk-hfad-1_unhappy"
+  },
+  {
+   "id": "UNITED-STATES-OF-AMERICA",
+   "forms": [
+    "united states of america",
+    "usa"
+   ],
+   "source_label": "pk-hfad-1_america(country)"
+  },
+  {
+   "id": "UNIVERSITY",
+   "forms": [
+    "university"
+   ],
+   "source_label": "pk-hfad-1_university"
+  },
+  {
+   "id": "UNNECESSARY",
+   "forms": [
+    "unnecessary",
+    "wasteful",
+    "futile",
+    "pointless",
+    "useless"
+   ],
+   "source_label": "pk-hfad-1_unnecessary"
+  },
+  {
+   "id": "UNOCCUPIED",
+   "forms": [
+    "unoccupied",
+    "discharged",
+    "idle"
+   ],
+   "source_label": "pk-hfad-1_unoccupied"
+  },
+  {
+   "id": "UNWELL",
+   "forms": [
+    "unwell"
+   ],
+   "source_label": "pk-hfad-1_unwell"
+  },
+  {
+   "id": "UP-TO",
+   "forms": [
+    "up to",
+    "until"
+   ],
+   "source_label": "pk-hfad-1_until"
+  },
+  {
+   "id": "UPSET",
+   "forms": [
+    "upset",
+    "confused"
+   ],
+   "source_label": "pk-hfad-1_upset"
+  },
+  {
+   "id": "URDU",
+   "forms": [
+    "urdu"
+   ],
+   "source_label": "pk-hfad-1_urdu"
+  },
+  {
+   "id": "USE",
+   "forms": [
+    "use",
+    "usage",
+    "utilize"
+   ],
+   "source_label": "pk-hfad-1_use"
+  },
+  {
+   "id": "VAN",
+   "forms": [
+    "van"
+   ],
+   "source_label": "pk-hfad-1_van"
+  },
+  {
+   "id": "VARIOUS",
+   "forms": [
+    "various"
+   ],
+   "source_label": "pk-hfad-1_various"
+  },
+  {
+   "id": "VERY",
+   "forms": [
+    "very",
+    "many",
+    "a lot",
+    "lots"
+   ],
+   "source_label": "pk-hfad-1_very"
+  },
+  {
+   "id": "VILLAGE",
+   "forms": [
+    "village",
+    "rural"
+   ],
+   "source_label": "pk-hfad-1_village"
+  },
+  {
+   "id": "VOLCANO",
+   "forms": [
+    "volcano",
+    "volcanic"
+   ],
+   "source_label": "pk-hfad-1_volcano"
+  },
+  {
+   "id": "WAIT",
+   "forms": [
+    "wait",
+    "waiting",
+    "anticipate",
+    "anticipation"
+   ],
+   "source_label": "pk-hfad-1_wait"
+  },
+  {
+   "id": "WAKE",
+   "forms": [
+    "wake",
+    "wake up",
+    "waking up",
+    "awake",
+    "awaken",
+    "awakened"
+   ],
+   "source_label": "pk-hfad-1_wake"
+  },
+  {
+   "id": "WALK",
+   "forms": [
+    "walk",
+    "walking"
+   ],
+   "source_label": "pk-hfad-1_walk"
+  },
+  {
+   "id": "WARMTH",
+   "forms": [
+    "warmth",
+    "summer"
+   ],
+   "source_label": "pk-hfad-1_heat(noun)"
+  },
+  {
+   "id": "WASHROOM",
+   "forms": [
+    "washroom",
+    "bathroom",
+    "toilet"
+   ],
+   "source_label": "pk-hfad-1_washroom"
+  },
+  {
+   "id": "WATERMELON",
+   "forms": [
+    "watermelon"
+   ],
+   "source_label": "pk-hfad-1_watermelon"
+  },
+  {
+   "id": "WE",
+   "forms": [
+    "we"
+   ],
+   "source_label": "pk-hfad-1_we"
+  },
+  {
+   "id": "WEAK",
+   "forms": [
+    "weak",
+    "weaker",
+    "weakness"
+   ],
+   "source_label": "pk-hfad-1_weak"
+  },
+  {
+   "id": "WEALTH",
+   "forms": [
+    "wealth",
+    "wealthy",
+    "rich"
+   ],
+   "source_label": "pk-hfad-1_wealth"
+  },
+  {
+   "id": "WEATHER",
+   "forms": [
+    "weather"
+   ],
+   "source_label": "pk-hfad-1_weather"
+  },
+  {
+   "id": "WEDDING",
+   "forms": [
+    "wedding",
+    "marriage"
+   ],
+   "source_label": "pk-hfad-1_wedding"
+  },
+  {
+   "id": "WEEK",
+   "forms": [
+    "week"
+   ],
+   "source_label": "pk-hfad-1_week"
+  },
+  {
+   "id": "WHAT",
+   "forms": [
+    "what"
+   ],
+   "source_label": "pk-hfad-1_what"
+  },
+  {
+   "id": "WHITE",
+   "forms": [
+    "white",
+    "pale"
+   ],
+   "source_label": "pk-hfad-1_white"
+  },
+  {
+   "id": "WHO",
+   "forms": [
+    "who"
+   ],
+   "source_label": "pk-hfad-1_who"
+  },
+  {
+   "id": "WHOM",
+   "forms": [
+    "whom",
+    "whose"
+   ],
+   "source_label": "pk-hfad-1_whom"
+  },
+  {
+   "id": "WISE",
+   "forms": [
+    "wise",
+    "intelligent",
+    "knowledgeable"
+   ],
+   "source_label": "pk-hfad-1_wise"
+  },
+  {
+   "id": "WITH",
+   "forms": [
+    "with",
+    "together",
+    "along"
+   ],
+   "source_label": "pk-hfad-1_with"
+  },
+  {
+   "id": "WOMAN",
+   "forms": [
+    "woman",
+    "female",
+    "lady"
+   ],
+   "source_label": "pk-hfad-1_woman"
+  },
+  {
+   "id": "WORD",
+   "forms": [
+    "word",
+    "words"
+   ],
+   "source_label": "pk-hfad-1_word"
+  },
+  {
+   "id": "WORK",
+   "forms": [
+    "work",
+    "task"
+   ],
+   "source_label": "pk-hfad-1_work"
+  },
+  {
+   "id": "WORLD",
+   "forms": [
+    "world",
+    "earth"
+   ],
+   "source_label": "pk-hfad-1_world"
+  },
+  {
+   "id": "WORRY",
+   "forms": [
+    "worry",
+    "worried"
+   ],
+   "source_label": "pk-hfad-1_worry"
+  },
+  {
+   "id": "WRONG",
+   "forms": [
+    "wrong",
+    "incorrect",
+    "erroneous",
+    "false",
+    "error",
+    "mistake",
+    "mistaken",
+    "inaccurate"
+   ],
+   "source_label": "pk-hfad-1_wrong"
+  },
+  {
+   "id": "YEAR",
+   "forms": [
+    "year",
+    "yearly",
+    "annual",
+    "annually",
+    "annum"
+   ],
+   "source_label": "pk-hfad-1_year"
+  },
+  {
+   "id": "YELLOW",
+   "forms": [
+    "yellow",
+    "yellowish"
+   ],
+   "source_label": "pk-hfad-1_yellow"
+  },
+  {
+   "id": "YOGURT",
+   "forms": [
+    "yogurt"
+   ],
+   "source_label": "pk-hfad-1_yogurt"
+  },
+  {
+   "id": "ZAKAT",
+   "forms": [
+    "zakat"
+   ],
+   "source_label": "pk-hfad-1_zakat"
+  },
+  {
+   "id": "ZUHR",
+   "forms": [
+    "zuhr"
+   ],
+   "source_label": "pk-hfad-1_zuhr"
+  }
+ ],
+ "form_conflicts": []
+}
