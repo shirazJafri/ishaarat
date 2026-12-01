@@ -39,3 +39,11 @@ def test_particle_order_covers_all_particles():
         "negation",
         "question",
     ]
+
+
+def test_clause_order_assumptions_used_by_linearizer():
+    # Linearizer treats the first slot as the time frame and needs a predicate slot.
+    slots = [r.slot for r in default_grammar().clause_order]
+    assert slots[0] == "time"
+    assert "predicate" in slots
+    assert len(slots) == len(set(slots))

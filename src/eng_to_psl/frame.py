@@ -87,7 +87,3 @@ class Clause:
     before: list[Clause] = field(default_factory=list)
     after: list[Clause] = field(default_factory=list)
     notes: list[str] = field(default_factory=list)
-
-    @property
-    def explicit_time(self) -> bool:
-        return bool(self.time)

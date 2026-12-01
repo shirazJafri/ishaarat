@@ -5,14 +5,16 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from typing import get_args
 
+from .lexicon import OovPolicy
 from .pipeline import Translator
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="eng-to-psl", description=__doc__)
     parser.add_argument("text", nargs="*", help="English text (reads stdin lines if omitted)")
-    parser.add_argument("--oov", choices=["lemma", "fingerspell"], default="lemma")
+    parser.add_argument("--oov", choices=get_args(OovPolicy), default="lemma")
     parser.add_argument("--debug", action="store_true", help="print rule trace as JSON")
     args = parser.parse_args(argv)
 

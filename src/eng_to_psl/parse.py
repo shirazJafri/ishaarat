@@ -7,6 +7,7 @@ participants, question type); ``linearize.py`` decides how PSL orders it.
 from __future__ import annotations
 
 from collections.abc import Iterable
+from typing import Literal
 
 from spacy.tokens import Span, Token
 
@@ -17,6 +18,13 @@ WH_TAGS = {"WP", "WP$", "WRB", "WDT"}
 FUTURE_MODALS = {"will", "shall", "'ll", "wo"}
 PHRASAL_PARTICLES = {"back", "up", "down", "out", "away", "off", "over", "on"}
 TIME_MODIFIERS = {"last", "next", "this", "every"}
+
+# Analysis-time rule IDs (recorded in the trace; the rules themselves are English
+# analysis, so they have no grammar.yaml entry).
+R_WEATHER_IT_DROPPED = "R-WEATHER-IT-DROPPED"
+R_PASSIVE_TO_ACTIVE = "R-PASSIVE-TO-ACTIVE"
+R_GOING_TO_FUTURE = "R-GOING-TO-FUTURE"
+R_HAVE_TO_MODAL = "R-HAVE-TO-MODAL"
 SKIP_DEPS = {"punct", "cc", "mark", "case", "aux", "auxpass", "det", "dep", "preconj"}
 
 
@@ -44,11 +52,11 @@ class Analyzer:
     # ------------------------------------------------------------------ sentence
     def sentence(self, sent: Span) -> list[Clause]:
         question = sent.text.rstrip().endswith("?")
-        main = self.clause(sent.root, role="main", question=question)
+        main = self._clause(sent.root, role="main", question=question)
         return list(_flatten(main))
 
     # ------------------------------------------------------------------ clause
-    def clause(
+    def _clause(
         self,
         head: Token,
         *,
@@ -79,7 +87,7 @@ class Analyzer:
             dep = ch.dep_
             if dep in SKIP_DEPS or dep == "expl":
                 continue
-            if relative_head is not None and ch.tag_ in WH_TAGS | {"WDT"} and dep != "advmod":
+            if relative_head is not None and ch.tag_ in WH_TAGS and dep != "advmod":
                 # relative pronoun -> the noun it stands for
                 np = NounPhrase(head=[_word(relative_head)])
                 self._place_argument(c, dep, np, copula)
@@ -98,21 +106,9 @@ class Analyzer:
                 c.wh = ch.lemma_.lower()
                 continue
             if dep in ("nsubj", "csubj", "nsubjpass", "dobj", "dative", "attr", "oprd"):
-                if dep == "nsubj" and ch.lower_ == "it" and verb.lemma_ in self.weather:
-                    c.notes.append("R-WEATHER-IT-DROPPED")
-                    continue
-                if dep == "attr" and c.existential:
-                    np = self.noun_phrase(ch, c, allow_wh)
-                    c.subject.append(np)
-                    continue
-                if dep == "attr" and copula:
-                    c.predicate.append(self.noun_phrase(ch, c, allow_wh))
-                    continue
-                self._place_argument(c, dep, self.noun_phrase(ch, c, allow_wh), copula)
+                self._argument(c, ch, verb, copula, allow_wh)
             elif dep == "agent":
-                for pobj in (t for t in ch.children if t.dep_ == "pobj"):
-                    c.subject.append(self.noun_phrase(pobj, c, allow_wh))
-                c.notes.append("R-PASSIVE-TO-ACTIVE")
+                self._agent(c, ch, allow_wh)
             elif dep == "acomp":
                 c.predicate.extend(self._adjective(ch))
             elif dep == "prep":
@@ -123,29 +119,60 @@ class Analyzer:
             elif dep == "prt":
                 particle = ch
             elif dep in ("xcomp", "ccomp"):
-                c.complement.append(self.clause(ch, role="complement"))
+                c.complement.append(self._clause(ch, role="complement"))
             elif dep == "advcl":
-                sub = self.clause(ch, role="adverbial")
-                marks = {t.lemma_.lower() for t in ch.children if t.dep_ == "mark"}
-                if marks & {"if", "unless"}:
-                    sub.conditional = True
-                    sub.negated = sub.negated or "unless" in marks
-                    c.before.append(sub)
-                elif ch.i < verb.i:
-                    c.before.append(sub)
-                else:
-                    c.after.append(sub)
+                self._adverbial_clause(c, ch, verb)
             elif dep == "conj" and ch.pos_ in ("VERB", "AUX"):
-                c.after.append(self.clause(ch, role="conj", inherit=c))
+                c.after.append(self._clause(ch, role="conj", inherit=c))
             elif dep in ("relcl", "acl"):
                 continue
             elif dep == "intj" and ch.lower_ != "please":
                 c.manner.append(_word(ch))
 
-        # predicate
+        self._finish_predicate(c, verb, particle, copula)
+        self._classify_kind(c, verb, aux, allow_wh=allow_wh, has_subject=has_subject)
+        return c
+
+    # ------------------------------------------------------------------ clause parts
+    def _argument(self, c: Clause, ch: Token, verb: Token, copula: bool, allow_wh: bool) -> None:
+        """Subject/object/attribute dependents."""
+        if ch.dep_ == "nsubj" and ch.lower_ == "it" and verb.lemma_ in self.weather:
+            c.notes.append(R_WEATHER_IT_DROPPED)
+            return
+        np = self._noun_phrase(ch, c, allow_wh)
+        if ch.dep_ == "attr" and c.existential:
+            c.subject.append(np)  # "There is a book": the existent is the participant
+        else:
+            self._place_argument(c, ch.dep_, np, copula)
+
+    def _agent(self, c: Clause, agent: Token, allow_wh: bool) -> None:
+        """Passive 'by'-phrase: the agent becomes the subject."""
+        for pobj in (t for t in agent.children if t.dep_ == "pobj"):
+            c.subject.append(self._noun_phrase(pobj, c, allow_wh))
+        c.notes.append(R_PASSIVE_TO_ACTIVE)
+
+    def _adverbial_clause(self, c: Clause, advcl: Token, verb: Token) -> None:
+        """Conditions always precede the main clause; other adverbial clauses keep
+        their English position."""
+        sub = self._clause(advcl, role="adverbial")
+        marks = {t.lemma_.lower() for t in advcl.children if t.dep_ == "mark"}
+        if marks & {"if", "unless"}:
+            sub.conditional = True
+            sub.negated = sub.negated or "unless" in marks
+            c.before.append(sub)
+        elif advcl.i < verb.i:
+            c.before.append(sub)
+        else:
+            c.after.append(sub)
+
+    def _finish_predicate(
+        self, c: Clause, verb: Token, particle: Token | None, copula: bool
+    ) -> None:
+        """Existential sign, or the verb (plus phrasal particle). Copular predicates
+        were already collected from acomp/attr/prep dependents."""
         if c.existential:
             if not c.negated:
-                c.predicate.append(Sign(self.g.existential.sign or "EXIST", "R-EXISTENTIAL"))
+                c.predicate.append(Sign(self.g.existential.sign, self.g.existential.rule))
             else:
                 c.neg_kind = "existential"
         elif not copula:
@@ -153,12 +180,16 @@ class Analyzer:
             if particle is not None:
                 c.predicate.append(_word(particle, optional=True))
 
+    @staticmethod
+    def _classify_kind(
+        c: Clause, verb: Token, aux: list[Token], *, allow_wh: bool, has_subject: bool
+    ) -> None:
         if c.wh is not None:
             c.kind = "wh"
         elif allow_wh:
             c.kind = "polar"
         elif (
-            role == "main"
+            c.role == "main"
             and not has_subject
             and verb.tag_ == "VB"
             and c.modal is None
@@ -167,7 +198,6 @@ class Analyzer:
             c.kind = "imperative"
             if c.negated and any(a.lemma_ == "do" for a in aux):
                 c.neg_kind = "imperative"
-        return c
 
     def _resolve_periphrasis(self, head: Token, c: Clause) -> tuple[Token, list[Token]]:
         """'going to V' (future) and 'have to V' (obligation) become features of V."""
@@ -184,10 +214,10 @@ class Analyzer:
         aux_be = any(ch.dep_ == "aux" and ch.lemma_ == "be" for ch in head.children)
         if head.lemma_ == "go" and head.tag_ == "VBG" and aux_be:
             c.tense = "future"
-            c.notes.append("R-GOING-TO-FUTURE")
+            c.notes.append(R_GOING_TO_FUTURE)
         elif head.lemma_ == "have" and head.tag_ in ("VB", "VBP", "VBZ", "VBD"):
             c.modal = "have_to"
-            c.notes.append("R-HAVE-TO-MODAL")
+            c.notes.append(R_HAVE_TO_MODAL)
             if head.tag_ == "VBD":
                 c.tense = "past"
         else:
@@ -235,7 +265,7 @@ class Analyzer:
             if allow_wh and pobj.tag_ in WH_TAGS and pobj.lemma_.lower() in self.g.wh.signs:
                 c.wh = pobj.lemma_.lower()
                 continue
-            np = self.noun_phrase(pobj, c, allow_wh)
+            np = self._noun_phrase(pobj, c, allow_wh)
             if prep.lemma_.lower() in self.g.keep_prepositions:
                 np.nominal_modifiers.insert(0, NounPhrase(head=[_word(prep)]))
             if copula and not c.predicate and not c.existential:
@@ -252,7 +282,8 @@ class Analyzer:
                 nums = [_word(t) for t in unit.children if t.dep_ == "nummod"]
                 parts: tuple[Word | Sign, ...] = (*nums, _word(unit))
                 c.time.append(Compound(parts))
-            c.time.append(Sign(self.g.tense.duration_ago.sign or "BEFORE", "R-DURATION-BEFORE"))
+            ago = self.g.tense.duration_ago
+            c.time.append(Sign(ago.sign, ago.rule))
             return False
         if self._is_time(adv):
             c.time.append(self._time_np(adv))
@@ -290,19 +321,24 @@ class Analyzer:
         return pieces
 
     # ------------------------------------------------------------------ noun phrase
-    def noun_phrase(self, tok: Token, c: Clause, allow_wh: bool) -> NounPhrase:
+    def _noun_phrase(self, tok: Token, c: Clause, allow_wh: bool) -> NounPhrase:
+        """Build the noun phrase headed by ``tok``.
+
+        Side effects on the enclosing clause ``c``: records a wh-word found inside the
+        phrase (``c.wh``), negation by "no" (``c.negated``), and relative clauses
+        (appended to ``c.before``, in parse order)."""
         key = tok.lower_
         if tok.tag_ in ("PRP", "PRP$") and key in self.pronouns:
-            return NounPhrase(head=[Sign(self.pronouns[key], "R-INDEX-PRONOUN")])
+            return NounPhrase(head=[Sign(self.pronouns[key], self.g.pronouns.rule)])
         np = NounPhrase(head=[_word(tok)])
         for ch in tok.children:
             dep, lemma = ch.dep_, ch.lemma_.lower()
             if dep == "poss":
-                np.possessor = self.noun_phrase(ch, c, allow_wh)
+                np.possessor = self._noun_phrase(ch, c, allow_wh)
                 if allow_wh and ch.tag_ == "WP$":
                     c.wh, np.possessor = "whose", None
             elif dep == "compound":
-                np.nominal_modifiers.append(self.noun_phrase(ch, c, allow_wh))
+                np.nominal_modifiers.append(self._noun_phrase(ch, c, allow_wh))
             elif dep == "amod":
                 how = any(t.lower_ == "how" for t in ch.children)
                 if how and allow_wh and lemma in ("many", "much"):
@@ -324,21 +360,35 @@ class Analyzer:
                     c.wh = lemma
             elif dep == "prep":
                 for pobj in (t for t in ch.children if t.dep_ == "pobj"):
-                    np.nominal_modifiers.append(self.noun_phrase(pobj, c, allow_wh))
+                    np.nominal_modifiers.append(self._noun_phrase(pobj, c, allow_wh))
             elif dep == "appos":
-                np.apposition.append(self.noun_phrase(ch, c, allow_wh))
+                np.apposition.append(self._noun_phrase(ch, c, allow_wh))
             elif dep == "conj":
-                np.conjuncts.append(self.noun_phrase(ch, c, allow_wh))
+                np.conjuncts.append(self._noun_phrase(ch, c, allow_wh))
             elif dep in ("relcl", "acl") and ch.pos_ in ("VERB", "AUX"):
-                c.before.append(self.clause(ch, role="relative", relative_head=tok))
+                c.before.append(self._clause(ch, role="relative", relative_head=tok))
             elif dep == "advmod" and ch.tag_ not in WH_TAGS:
                 np.adjectives.append(_word(ch))
         return np
 
 
 def _flatten(c: Clause) -> Iterable[Clause]:
+    """Clauses in output order. Relative/adverbial clauses attached inside a complement
+    clause are hoisted around the matrix clause: the complement itself is folded into
+    the matrix predicate (no frame, no particles), so they need their own clauses."""
     for b in c.before:
         yield from _flatten(b)
+    for comp in c.complement:
+        yield from _hoisted(comp, "before")
     yield c
+    for comp in c.complement:
+        yield from _hoisted(comp, "after")
     for a in c.after:
         yield from _flatten(a)
+
+
+def _hoisted(comp: Clause, side: Literal["before", "after"]) -> Iterable[Clause]:
+    for inner in comp.complement:
+        yield from _hoisted(inner, side)
+    for sub in getattr(comp, side):
+        yield from _flatten(sub)

@@ -18,14 +18,13 @@ from typing import Literal
 
 import yaml
 
-Method = Literal["grammar", "mwe", "exact", "lemma", "oov", "fingerspell", "number"]
+Method = Literal["mwe", "exact", "lemma", "oov", "fingerspell", "number"]
 OovPolicy = Literal["lemma", "fingerspell"]
+# Token sources that count as "covered" by the sign lexicon.
+RESOLVED_BY_LEXICON = frozenset({"exact", "lemma", "mwe", "number"})
 
 _LETTER = re.compile(r"[A-Za-z]")
 _ID_CHARS = re.compile(r"[^A-Z0-9'\-]+")
-
-# The two-handed English-based manual alphabet is used in Pakistan (Z2000 §2.3.2).
-ALPHABET = frozenset("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
 
 
 @dataclass(frozen=True)
@@ -49,6 +48,18 @@ class Lexicon:
         if lem in self.forms:
             return LexHit(self.forms[lem], "lemma")
         return None
+
+    def resolve(self, text: str, lemma: str, pos: str, oov: OovPolicy) -> LexHit:
+        """Resolve one word: lexicon, then digits, then fingerspelling for proper nouns
+        (or everything under ``oov='fingerspell'``), then the uppercase lemma."""
+        hit = self.lookup(text, lemma)
+        if hit is not None:
+            return hit
+        if text.replace(",", "").isdigit():
+            return LexHit(text.replace(",", ""), "number")
+        if pos == "PROPN" or oov == "fingerspell":
+            return LexHit(self.fingerspell(text), "fingerspell")
+        return LexHit(self.oov_gloss(lemma), "oov")
 
     def lookup_phrase(self, texts: list[str], lemmas: list[str]) -> str | None:
         for words in (texts, lemmas):

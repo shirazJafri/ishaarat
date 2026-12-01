@@ -1,0 +1,5211 @@
+# serializer version: 1
+# name: test_golden_traces
+  dict({
+    'Ago, it rained.': list([
+      dict({
+        'english': 'Ago, it rained.',
+        'gloss': 'BEFORE RAIN',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-WEATHER-IT-DROPPED',
+          'R-TIME-INITIAL',
+          'R-PREDICATE-FINAL',
+          'R-DURATION-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-DURATION-BEFORE',
+          }),
+          dict({
+            'english': 'rained',
+            'gloss': 'RAIN',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    "Ali's book is new.": list([
+      dict({
+        'english': "Ali's book is new.",
+        'gloss': 'A*L*I BOOK NEW',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'Ali',
+            'gloss': 'A*L*I',
+            'source': 'fingerspell',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'new',
+            'gloss': 'NEW',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'Ali, my friend, is a doctor.': list([
+      dict({
+        'english': 'Ali, my friend, is a doctor.',
+        'gloss': 'A*L*I IX-1 FRIEND DOCTOR',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'Ali',
+            'gloss': 'A*L*I',
+            'source': 'fingerspell',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'friend',
+            'gloss': 'FRIEND',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'doctor',
+            'gloss': 'DOCTOR',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'All good boys sleep.': list([
+      dict({
+        'english': 'All good boys sleep.',
+        'gloss': 'GOOD BOY ALL SLEEP',
+        'lexicon_coverage': 0.75,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'good',
+            'gloss': 'GOOD',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'boys',
+            'gloss': 'BOY',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'All',
+            'gloss': 'ALL',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'sleep',
+            'gloss': 'SLEEP',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'All the students came.': list([
+      dict({
+        'english': 'All the students came.',
+        'gloss': 'BEFORE STUDENT ALL COME',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'students',
+            'gloss': 'STUDENT',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'All',
+            'gloss': 'ALL',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'came',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Because it rained, we stayed home.': list([
+      dict({
+        'english': 'Because it rained, we stayed home.',
+        'gloss': 'BEFORE RAIN IX-1-PL HOUSE STAY',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-WEATHER-IT-DROPPED',
+          'R-TIME-INITIAL',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'rained',
+            'gloss': 'RAIN',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1-PL',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'home',
+            'gloss': 'HOUSE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'stayed',
+            'gloss': 'STAY',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Can you help me?': list([
+      dict({
+        'english': 'Can you help me?',
+        'gloss': '[q IX-2 IX-1 HELP CAN]',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-POLAR-NMM',
+          'R-INDEX-PRONOUN',
+          'R-MODAL-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'help',
+            'gloss': 'HELP',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'CAN',
+            'source': 'R-MODAL-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Close the door.': list([
+      dict({
+        'english': 'Close the door.',
+        'gloss': 'DOOR CLOSE',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'door',
+            'gloss': 'DOOR',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'Close',
+            'gloss': 'CLOSE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Deaf people are good.': list([
+      dict({
+        'english': 'Deaf people are good.',
+        'gloss': 'DEAF PEOPLE GOOD',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'deaf',
+            'gloss': 'DEAF',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'people',
+            'gloss': 'PEOPLE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'good',
+            'gloss': 'GOOD',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'Deaf people use sign language.': list([
+      dict({
+        'english': 'Deaf people use sign language.',
+        'gloss': 'DEAF PEOPLE SIGN LANGUAGE USE',
+        'lexicon_coverage': 0.4,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'deaf',
+            'gloss': 'DEAF',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'people',
+            'gloss': 'PEOPLE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'sign',
+            'gloss': 'SIGN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'language',
+            'gloss': 'LANGUAGE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'use',
+            'gloss': 'USE',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'Did you eat?': list([
+      dict({
+        'english': 'Did you eat?',
+        'gloss': '[q BEFORE IX-2 EAT]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-POLAR-NMM',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'eat',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Do you like tea?': list([
+      dict({
+        'english': 'Do you like tea?',
+        'gloss': '[q IX-2 TEA LIKE]',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-POLAR-NMM',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'tea',
+            'gloss': 'TEA',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'like',
+            'gloss': 'LIKE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    "Don't beat me.": list([
+      dict({
+        'english': "Don't beat me.",
+        'gloss': "IX-1 [neg BEAT DON'T]",
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-NEG-IMPERATIVE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'beat',
+            'gloss': 'BEAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': "DON'T",
+            'source': 'R-NEG-IMPERATIVE',
+          }),
+        ]),
+      }),
+    ]),
+    "Don't eat.": list([
+      dict({
+        'english': "Don't eat.",
+        'gloss': "[neg EAT DON'T]",
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PREDICATE-FINAL',
+          'R-NEG-IMPERATIVE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'eat',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': "DON'T",
+            'source': 'R-NEG-IMPERATIVE',
+          }),
+        ]),
+      }),
+    ]),
+    "Don't go there!": list([
+      dict({
+        'english': "Don't go there!",
+        'gloss': "THERE [neg GO DON'T]",
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-NEG-IMPERATIVE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'there',
+            'gloss': 'THERE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': "DON'T",
+            'source': 'R-NEG-IMPERATIVE',
+          }),
+        ]),
+      }),
+    ]),
+    "Don't you like sign language?": list([
+      dict({
+        'english': "Don't you like sign language?",
+        'gloss': '[q IX-2 LANGUAGE LIKE [neg SIGN NOT]]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-MODIFIER-BEFORE-HEAD',
+          'R-PREDICATE-FINAL',
+          'R-POLAR-NMM',
+          'R-INDEX-PRONOUN',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'language',
+            'gloss': 'LANGUAGE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'like',
+            'gloss': 'LIKE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'sign',
+            'gloss': 'SIGN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Give him the book.': list([
+      dict({
+        'english': 'Give him the book.',
+        'gloss': 'IX-3 BOOK GIVE',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'Give',
+            'gloss': 'GIVE',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'Go home.': list([
+      dict({
+        'english': 'Go home.',
+        'gloss': 'HOUSE GO',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'home',
+            'gloss': 'HOUSE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'Go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He came two years ago.': list([
+      dict({
+        'english': 'He came two years ago.',
+        'gloss': 'TWO+YEAR BEFORE IX-3 COME',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-DURATION-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'two years',
+            'gloss': 'TWO+YEAR',
+            'source': 'compound',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-DURATION-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'came',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He did not come.': list([
+      dict({
+        'english': 'He did not come.',
+        'gloss': 'BEFORE IX-3 [neg COME NOT]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'come',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'He had to work.': list([
+      dict({
+        'english': 'He had to work.',
+        'gloss': 'BEFORE IX-3 WORK MUST',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-HAVE-TO-MODAL',
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+          'R-MODAL-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'work',
+            'gloss': 'WORK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'MUST',
+            'source': 'R-MODAL-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'He has eaten the food.': list([
+      dict({
+        'english': 'He has eaten the food.',
+        'gloss': 'IX-3 FOOD EAT COMPLETE',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-COMPLETIVE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'food',
+            'gloss': 'FOOD',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'eaten',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'COMPLETE',
+            'source': 'R-COMPLETIVE-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'He is a very good teacher and a kind man.': list([
+      dict({
+        'english': 'He is a very good teacher and a kind man.',
+        'gloss': 'IX-3 VERY GOOD TEACHER KIND MAN',
+        'lexicon_coverage': 0.6,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'very',
+            'gloss': 'VERY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'good',
+            'gloss': 'GOOD',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'teacher',
+            'gloss': 'TEACHER',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'kind',
+            'gloss': 'KIND',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He is going home.': list([
+      dict({
+        'english': 'He is going home.',
+        'gloss': 'IX-3 HOUSE GO',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'home',
+            'gloss': 'HOUSE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'going',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He is my brother.': list([
+      dict({
+        'english': 'He is my brother.',
+        'gloss': 'IX-3 IX-1 BROTHER',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'brother',
+            'gloss': 'BROTHER',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'He is tall.': list([
+      dict({
+        'english': 'He is tall.',
+        'gloss': 'IX-3 TALL',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'tall',
+            'gloss': 'TALL',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He left when I arrived.': list([
+      dict({
+        'english': 'He left when I arrived.',
+        'gloss': 'BEFORE IX-3 LEAVE IX-1 ARRIVE',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'left',
+            'gloss': 'LEAVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'arrived',
+            'gloss': 'ARRIVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He lives there.': list([
+      dict({
+        'english': 'He lives there.',
+        'gloss': 'IX-3 THERE LIVE',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'there',
+            'gloss': 'THERE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'lives',
+            'gloss': 'LIVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He lives with his big brother.': list([
+      dict({
+        'english': 'He lives with his big brother.',
+        'gloss': 'IX-3 IX-3 BIG BROTHER LIVE',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'big',
+            'gloss': 'BIG',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'brother',
+            'gloss': 'BROTHER',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'lives',
+            'gloss': 'LIVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He picked up the phone.': list([
+      dict({
+        'english': 'He picked up the phone.',
+        'gloss': 'BEFORE IX-3 PHONE PICK',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'phone',
+            'gloss': 'PHONE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'picked',
+            'gloss': 'PICK',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He ran and she walked.': list([
+      dict({
+        'english': 'He ran and she walked.',
+        'gloss': 'BEFORE IX-3 RUN IX-3 WALK',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'ran',
+            'gloss': 'RUN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'walked',
+            'gloss': 'WALK',
+            'source': 'lemma',
+          }),
+        ]),
+      }),
+    ]),
+    'He speaks very slowly.': list([
+      dict({
+        'english': 'He speaks very slowly.',
+        'gloss': 'IX-3 VERY SLOWLY SPEAK',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-MODIFIER-BEFORE-HEAD',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'very',
+            'gloss': 'VERY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'slowly',
+            'gloss': 'SLOWLY',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'speaks',
+            'gloss': 'SPEAK',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He thinks that it rained because I left.': list([
+      dict({
+        'english': 'He thinks that it rained because I left.',
+        'gloss': 'IX-3 RAIN THINK BEFORE IX-1 LEAVE',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-COMPLEMENT-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-TIME-INITIAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'rained',
+            'gloss': 'RAIN',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'thinks',
+            'gloss': 'THINK',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'left',
+            'gloss': 'LEAVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He told me to go.': list([
+      dict({
+        'english': 'He told me to go.',
+        'gloss': 'BEFORE IX-3 IX-1 GO TELL',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-COMPLEMENT-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'told',
+            'gloss': 'TELL',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He took off his coat.': list([
+      dict({
+        'english': 'He took off his coat.',
+        'gloss': 'BEFORE IX-3 IX-3 COAT TAKE',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'coat',
+            'gloss': 'COAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'took',
+            'gloss': 'TAKE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He wants to eat.': list([
+      dict({
+        'english': 'He wants to eat.',
+        'gloss': 'IX-3 EAT WANT',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-COMPLEMENT-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'eat',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'wants',
+            'gloss': 'WANT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'He was reading a book.': list([
+      dict({
+        'english': 'He was reading a book.',
+        'gloss': 'BEFORE IX-3 BOOK READ',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'reading',
+            'gloss': 'READ',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Hello, my name is Ali.': list([
+      dict({
+        'english': 'Hello, my name is Ali.',
+        'gloss': 'IX-1 NAME HELLO A*L*I',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-MODIFIER-BEFORE-HEAD',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'name',
+            'gloss': 'NAME',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'Hello',
+            'gloss': 'HELLO',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'Ali',
+            'gloss': 'A*L*I',
+            'source': 'fingerspell',
+          }),
+        ]),
+      }),
+    ]),
+    'How many books do you have?': list([
+      dict({
+        'english': 'How many books do you have?',
+        'gloss': 'IX-2 BOOK [whq HAVE NUMBER+G-WH]',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'books',
+            'gloss': 'BOOK',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'have',
+            'gloss': 'HAVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NUMBER+G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'How much money do you have?': list([
+      dict({
+        'english': 'How much money do you have?',
+        'gloss': 'IX-2 MONEY [whq HAVE G-WH]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'money',
+            'gloss': 'MONEY',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'have',
+            'gloss': 'HAVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I am deaf.': list([
+      dict({
+        'english': 'I am deaf.',
+        'gloss': 'IX-1 DEAF',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'deaf',
+            'gloss': 'DEAF',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I am eating food.': list([
+      dict({
+        'english': 'I am eating food.',
+        'gloss': 'IX-1 FOOD EAT',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'food',
+            'gloss': 'FOOD',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'eating',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I am going to eat.': list([
+      dict({
+        'english': 'I am going to eat.',
+        'gloss': 'LATER IX-1 EAT',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-GOING-TO-FUTURE',
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-FUTURE-LATER',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'LATER',
+            'source': 'R-FUTURE-LATER',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'eat',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I am happy here.': list([
+      dict({
+        'english': 'I am happy here.',
+        'gloss': 'IX-1 HERE HAPPINESS',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'here',
+            'gloss': 'HERE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'happy',
+            'gloss': 'HAPPINESS',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'I am hungry. I want food.': list([
+      dict({
+        'english': 'I am hungry.',
+        'gloss': 'IX-1 HUNGRY',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'hungry',
+            'gloss': 'HUNGRY',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+      dict({
+        'english': 'I want food.',
+        'gloss': 'IX-1 FOOD WANT',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'food',
+            'gloss': 'FOOD',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'want',
+            'gloss': 'WANT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I ate food.': list([
+      dict({
+        'english': 'I ate food.',
+        'gloss': 'BEFORE IX-1 FOOD EAT',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'food',
+            'gloss': 'FOOD',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'ate',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I came home and ate food.': list([
+      dict({
+        'english': 'I came home and ate food.',
+        'gloss': 'BEFORE IX-1 HOUSE COME FOOD EAT',
+        'lexicon_coverage': 0.25,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'home',
+            'gloss': 'HOUSE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'came',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'food',
+            'gloss': 'FOOD',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'ate',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I can swim.': list([
+      dict({
+        'english': 'I can swim.',
+        'gloss': 'IX-1 SWIM CAN',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-MODAL-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'swim',
+            'gloss': 'SWIM',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'CAN',
+            'source': 'R-MODAL-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I do not know.': list([
+      dict({
+        'english': 'I do not know.',
+        'gloss': 'IX-1 [neg KNOW NOT]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'know',
+            'gloss': 'KNOW',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I do not like tea.': list([
+      dict({
+        'english': 'I do not like tea.',
+        'gloss': 'IX-1 TEA [neg LIKE NOT]',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'tea',
+            'gloss': 'TEA',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'like',
+            'gloss': 'LIKE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I eat and drink.': list([
+      dict({
+        'english': 'I eat and drink.',
+        'gloss': 'IX-1 EAT DRINK',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'eat',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'drink',
+            'gloss': 'DRINK',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I go to school every day.': list([
+      dict({
+        'english': 'I go to school every day.',
+        'gloss': 'DAY IX-1 SCHOOL GO',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'day',
+            'gloss': 'DAY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'school',
+            'gloss': 'SCHOOL',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I go to school.': list([
+      dict({
+        'english': 'I go to school.',
+        'gloss': 'IX-1 SCHOOL GO',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'school',
+            'gloss': 'SCHOOL',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I have a book to read.': list([
+      dict({
+        'english': 'I have a book to read.',
+        'gloss': 'READ IX-1 BOOK HAVE',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PREDICATE-FINAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'read',
+            'gloss': 'READ',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'have',
+            'gloss': 'HAVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I have eaten.': list([
+      dict({
+        'english': 'I have eaten.',
+        'gloss': 'IX-1 EAT COMPLETE',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-COMPLETIVE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'eaten',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'COMPLETE',
+            'source': 'R-COMPLETIVE-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I have many books.': list([
+      dict({
+        'english': 'I have many books.',
+        'gloss': 'IX-1 BOOK VERY HAVE',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'books',
+            'gloss': 'BOOK',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'many',
+            'gloss': 'VERY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'have',
+            'gloss': 'HAVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I have no money.': list([
+      dict({
+        'english': 'I have no money.',
+        'gloss': 'IX-1 MONEY [neg HAVE NOT]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'money',
+            'gloss': 'MONEY',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'have',
+            'gloss': 'HAVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I have not eaten.': list([
+      dict({
+        'english': 'I have not eaten.',
+        'gloss': 'IX-1 [neg EAT COMPLETE NOT]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-COMPLETIVE-FINAL',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'eaten',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'COMPLETE',
+            'source': 'R-COMPLETIVE-FINAL',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I have three books.': list([
+      dict({
+        'english': 'I have three books.',
+        'gloss': 'IX-1 BOOK THREE HAVE',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'books',
+            'gloss': 'BOOK',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'three',
+            'gloss': 'THREE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'have',
+            'gloss': 'HAVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I have to go to school.': list([
+      dict({
+        'english': 'I have to go to school.',
+        'gloss': 'IX-1 SCHOOL GO MUST',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-HAVE-TO-MODAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-MODAL-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'school',
+            'gloss': 'SCHOOL',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'MUST',
+            'source': 'R-MODAL-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I have to go.': list([
+      dict({
+        'english': 'I have to go.',
+        'gloss': 'IX-1 GO MUST',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-HAVE-TO-MODAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-MODAL-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'MUST',
+            'source': 'R-MODAL-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I know what he is.': list([
+      dict({
+        'english': 'I know what he is.',
+        'gloss': 'IX-1 IX-3 WHAT KNOW',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-COMPLEMENT-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'what',
+            'gloss': 'WHAT',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'know',
+            'gloss': 'KNOW',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I like this book.': list([
+      dict({
+        'english': 'I like this book.',
+        'gloss': 'IX-1 BOOK IX LIKE',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-DEMONSTRATIVE-INDEX',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX',
+            'source': 'R-DEMONSTRATIVE-INDEX',
+          }),
+          dict({
+            'english': 'like',
+            'gloss': 'LIKE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I like to read books.': list([
+      dict({
+        'english': 'I like to read books.',
+        'gloss': 'IX-1 BOOK READ LIKE',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-COMPLEMENT-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'books',
+            'gloss': 'BOOK',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'read',
+            'gloss': 'READ',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'like',
+            'gloss': 'LIKE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I met a man who works in Lahore.': list([
+      dict({
+        'english': 'I met a man who works in Lahore.',
+        'gloss': 'MAN LAHORE WORK BEFORE IX-1 MAN MEET',
+        'lexicon_coverage': 0.4,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-TIME-INITIAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'Lahore',
+            'gloss': 'LAHORE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'works',
+            'gloss': 'WORK',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'met',
+            'gloss': 'MEET',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I never eat meat.': list([
+      dict({
+        'english': 'I never eat meat.',
+        'gloss': 'IX-1 MEAT [neg EAT NEVER]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'meat',
+            'gloss': 'MEAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'eat',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NEVER',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I saw 1,000 people.': list([
+      dict({
+        'english': 'I saw 1,000 people.',
+        'gloss': 'BEFORE IX-1 PEOPLE 1000 SEE',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'people',
+            'gloss': 'PEOPLE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': '1,000',
+            'gloss': '1000',
+            'source': 'number',
+          }),
+          dict({
+            'english': 'saw',
+            'gloss': 'SEE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I saw a beautiful flower.': list([
+      dict({
+        'english': 'I saw a beautiful flower.',
+        'gloss': 'BEFORE IX-1 BEAUTIFUL FLOWER SEE',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'beautiful',
+            'gloss': 'BEAUTIFUL',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'flower',
+            'gloss': 'FLOWER',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'saw',
+            'gloss': 'SEE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I saw him last week.': list([
+      dict({
+        'english': 'I saw him last week.',
+        'gloss': 'LAST-WEEK IX-1 IX-3 SEE',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'last week',
+            'gloss': 'LAST-WEEK',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'saw',
+            'gloss': 'SEE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I want to eat food.': list([
+      dict({
+        'english': 'I want to eat food.',
+        'gloss': 'IX-1 FOOD EAT WANT',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-COMPLEMENT-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'food',
+            'gloss': 'FOOD',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'eat',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'want',
+            'gloss': 'WANT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I want to go home.': list([
+      dict({
+        'english': 'I want to go home.',
+        'gloss': 'IX-1 HOUSE GO WANT',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-COMPLEMENT-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'home',
+            'gloss': 'HOUSE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'want',
+            'gloss': 'WANT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I was bitten by a dog.': list([
+      dict({
+        'english': 'I was bitten by a dog.',
+        'gloss': 'BEFORE DOG IX-1 BITE',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PASSIVE-TO-ACTIVE',
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'dog',
+            'gloss': 'DOG',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'bitten',
+            'gloss': 'BITE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I was not eating food.': list([
+      dict({
+        'english': 'I was not eating food.',
+        'gloss': 'BEFORE IX-1 FOOD [neg EAT NOT]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'food',
+            'gloss': 'FOOD',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'eating',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'I went to Karachi two years ago.': list([
+      dict({
+        'english': 'I went to Karachi two years ago.',
+        'gloss': 'TWO+YEAR BEFORE IX-1 K*A*R*A*C*H*I GO',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-DURATION-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'two years',
+            'gloss': 'TWO+YEAR',
+            'source': 'compound',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-DURATION-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'Karachi',
+            'gloss': 'K*A*R*A*C*H*I',
+            'source': 'fingerspell',
+          }),
+          dict({
+            'english': 'went',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I will go to Lahore.': list([
+      dict({
+        'english': 'I will go to Lahore.',
+        'gloss': 'LATER IX-1 LAHORE GO',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-FUTURE-LATER',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'LATER',
+            'source': 'R-FUTURE-LATER',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'Lahore',
+            'gloss': 'LAHORE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'I will have been there.': list([
+      dict({
+        'english': 'I will have been there.',
+        'gloss': 'LATER IX-1 THERE COMPLETE',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-FUTURE-LATER',
+          'R-INDEX-PRONOUN',
+          'R-COMPLETIVE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'LATER',
+            'source': 'R-FUTURE-LATER',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'there',
+            'gloss': 'THERE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'COMPLETE',
+            'source': 'R-COMPLETIVE-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'If it rains, I will stay home.': list([
+      dict({
+        'english': 'If it rains, I will stay home.',
+        'gloss': '[cond RAIN] LATER IX-1 HOUSE STAY',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-WEATHER-IT-DROPPED',
+          'R-PREDICATE-FINAL',
+          'R-CONDITIONAL-NMM',
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-FUTURE-LATER',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'rains',
+            'gloss': 'RAIN',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'LATER',
+            'source': 'R-FUTURE-LATER',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'home',
+            'gloss': 'HOUSE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'stay',
+            'gloss': 'STAY',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Is she a teacher?': list([
+      dict({
+        'english': 'Is she a teacher?',
+        'gloss': '[q IX-3 TEACHER]',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-POLAR-NMM',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'teacher',
+            'gloss': 'TEACHER',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'Is the book interesting?': list([
+      dict({
+        'english': 'Is the book interesting?',
+        'gloss': '[q BOOK INTERESTING]',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-POLAR-NMM',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'interesting',
+            'gloss': 'INTERESTING',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'It is raining.': list([
+      dict({
+        'english': 'It is raining.',
+        'gloss': 'RAIN',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-WEATHER-IT-DROPPED',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'raining',
+            'gloss': 'RAIN',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'It rains every day.': list([
+      dict({
+        'english': 'It rains every day.',
+        'gloss': 'DAY RAIN',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-WEATHER-IT-DROPPED',
+          'R-TIME-INITIAL',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'day',
+            'gloss': 'DAY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'rains',
+            'gloss': 'RAIN',
+            'source': 'lemma',
+          }),
+        ]),
+      }),
+    ]),
+    'Last year I bought a car.': list([
+      dict({
+        'english': 'Last year I bought a car.',
+        'gloss': 'LAST-YEAR IX-1 CAR BUY',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'last year',
+            'gloss': 'LAST-YEAR',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'car',
+            'gloss': 'CAR',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'bought',
+            'gloss': 'BUY',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Many good books are here.': list([
+      dict({
+        'english': 'Many good books are here.',
+        'gloss': 'GOOD BOOK VERY HERE',
+        'lexicon_coverage': 0.75,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'good',
+            'gloss': 'GOOD',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'books',
+            'gloss': 'BOOK',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'Many',
+            'gloss': 'VERY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'here',
+            'gloss': 'HERE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Many people like tea.': list([
+      dict({
+        'english': 'Many people like tea.',
+        'gloss': 'TEA PEOPLE',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'tea',
+            'gloss': 'TEA',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'people',
+            'gloss': 'PEOPLE',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'My brother is a teacher.': list([
+      dict({
+        'english': 'My brother is a teacher.',
+        'gloss': 'IX-1 BROTHER TEACHER',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'brother',
+            'gloss': 'BROTHER',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'teacher',
+            'gloss': 'TEACHER',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'My friend Ali is a doctor.': list([
+      dict({
+        'english': 'My friend Ali is a doctor.',
+        'gloss': 'IX-1 FRIEND A*L*I DOCTOR',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'friend',
+            'gloss': 'FRIEND',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'Ali',
+            'gloss': 'A*L*I',
+            'source': 'fingerspell',
+          }),
+          dict({
+            'english': 'doctor',
+            'gloss': 'DOCTOR',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'My friend lives in Lahore.': list([
+      dict({
+        'english': 'My friend lives in Lahore.',
+        'gloss': 'IX-1 FRIEND LAHORE LIVE',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'friend',
+            'gloss': 'FRIEND',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'Lahore',
+            'gloss': 'LAHORE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'lives',
+            'gloss': 'LIVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'My name is Ali.': list([
+      dict({
+        'english': 'My name is Ali.',
+        'gloss': 'IX-1 NAME A*L*I',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'name',
+            'gloss': 'NAME',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'Ali',
+            'gloss': 'A*L*I',
+            'source': 'fingerspell',
+          }),
+        ]),
+      }),
+    ]),
+    "My sister's friend lives in a small house.": list([
+      dict({
+        'english': "My sister's friend lives in a small house.",
+        'gloss': 'IX-1 SISTER FRIEND SMALL HOUSE LIVE',
+        'lexicon_coverage': 0.6,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'sister',
+            'gloss': 'SISTER',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'friend',
+            'gloss': 'FRIEND',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'small',
+            'gloss': 'SMALL',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'house',
+            'gloss': 'HOUSE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'lives',
+            'gloss': 'LIVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Next year I will go to Karachi.': list([
+      dict({
+        'english': 'Next year I will go to Karachi.',
+        'gloss': 'NEXT-YEAR IX-1 K*A*R*A*C*H*I GO',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'next year',
+            'gloss': 'NEXT-YEAR',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'Karachi',
+            'gloss': 'K*A*R*A*C*H*I',
+            'source': 'fingerspell',
+          }),
+          dict({
+            'english': 'go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'No student came.': list([
+      dict({
+        'english': 'No student came.',
+        'gloss': 'BEFORE STUDENT [neg COME NOT]',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'student',
+            'gloss': 'STUDENT',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'came',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Not now.': list([
+      dict({
+        'english': 'Not now.',
+        'gloss': '[neg NOW NOT]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PREDICATE-FINAL',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'now',
+            'gloss': 'NOW',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Please sit down.': list([
+      dict({
+        'english': 'Please sit down.',
+        'gloss': 'SIT',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'sit',
+            'gloss': 'SIT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'She asked him to leave.': list([
+      dict({
+        'english': 'She asked him to leave.',
+        'gloss': 'BEFORE IX-3 IX-3 LEAVE ASK',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-COMPLEMENT-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'leave',
+            'gloss': 'LEAVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'asked',
+            'gloss': 'ASK',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'She gave her mother a gift.': list([
+      dict({
+        'english': 'She gave her mother a gift.',
+        'gloss': 'BEFORE IX-3 IX-3 MOTHER GIFT GIVE',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'mother',
+            'gloss': 'MOTHER',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'gift',
+            'gloss': 'GIFT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'gave',
+            'gloss': 'GIVE',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'She has a red car.': list([
+      dict({
+        'english': 'She has a red car.',
+        'gloss': 'IX-3 RED CAR HAVE',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'red',
+            'gloss': 'RED',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'car',
+            'gloss': 'CAR',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'has',
+            'gloss': 'HAVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'She has finished her work.': list([
+      dict({
+        'english': 'She has finished her work.',
+        'gloss': 'IX-3 IX-3 WORK FINISH COMPLETE',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-COMPLETIVE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'work',
+            'gloss': 'WORK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'finished',
+            'gloss': 'FINISH',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'COMPLETE',
+            'source': 'R-COMPLETIVE-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'She is going to eat.': list([
+      dict({
+        'english': 'She is going to eat.',
+        'gloss': 'LATER IX-3 EAT',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-GOING-TO-FUTURE',
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-FUTURE-LATER',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'LATER',
+            'source': 'R-FUTURE-LATER',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'eat',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'She is not happy.': list([
+      dict({
+        'english': 'She is not happy.',
+        'gloss': 'IX-3 [neg HAPPINESS NOT]',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'happy',
+            'gloss': 'HAPPINESS',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'She is very happy.': list([
+      dict({
+        'english': 'She is very happy.',
+        'gloss': 'IX-3 VERY HAPPINESS',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'very',
+            'gloss': 'VERY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'happy',
+            'gloss': 'HAPPINESS',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'She said that she was tired.': list([
+      dict({
+        'english': 'She said that she was tired.',
+        'gloss': 'BEFORE IX-3 IX-3 TIRED SAY',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-COMPLEMENT-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'tired',
+            'gloss': 'TIRED',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'said',
+            'gloss': 'SAY',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'She said that the man who left is tall.': list([
+      dict({
+        'english': 'She said that the man who left is tall.',
+        'gloss': 'BEFORE MAN LEAVE IX-3 MAN TALL SAY',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-COMPLEMENT-BEFORE-PREDICATE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'left',
+            'gloss': 'LEAVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'tall',
+            'gloss': 'TALL',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'said',
+            'gloss': 'SAY',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'She went home yesterday.': list([
+      dict({
+        'english': 'She went home yesterday.',
+        'gloss': 'YESTERDAY IX-3 HOUSE GO',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'yesterday',
+            'gloss': 'YESTERDAY',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'home',
+            'gloss': 'HOUSE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'went',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'She will come in two years.': list([
+      dict({
+        'english': 'She will come in two years.',
+        'gloss': 'TWO+YEAR IX-3 COME',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'two years',
+            'gloss': 'TWO+YEAR',
+            'source': 'compound',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'come',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Sit down.': list([
+      dict({
+        'english': 'Sit down.',
+        'gloss': 'SIT',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'Sit',
+            'gloss': 'SIT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Some students did not come.': list([
+      dict({
+        'english': 'Some students did not come.',
+        'gloss': 'BEFORE STUDENT FEW [neg COME NOT]',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'students',
+            'gloss': 'STUDENT',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'Some',
+            'gloss': 'FEW',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'come',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'The book is interesting.': list([
+      dict({
+        'english': 'The book is interesting.',
+        'gloss': 'BOOK INTERESTING',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'interesting',
+            'gloss': 'INTERESTING',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'The book is on the table.': list([
+      dict({
+        'english': 'The book is on the table.',
+        'gloss': 'BOOK TABLE',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'table',
+            'gloss': 'TABLE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The book that I read was good.': list([
+      dict({
+        'english': 'The book that I read was good.',
+        'gloss': 'IX-1 BOOK READ BEFORE BOOK GOOD',
+        'lexicon_coverage': 0.75,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-TIME-INITIAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'read',
+            'gloss': 'READ',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'good',
+            'gloss': 'GOOD',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'The boy eats an apple.': list([
+      dict({
+        'english': 'The boy eats an apple.',
+        'gloss': 'BOY APPLE EAT',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'boy',
+            'gloss': 'BOY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'apple',
+            'gloss': 'APPLE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'eats',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The boy whose father is a doctor came.': list([
+      dict({
+        'english': 'The boy whose father is a doctor came.',
+        'gloss': 'WHOM PAPA DOCTOR BEFORE BOY COME',
+        'lexicon_coverage': 0.6,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-TIME-INITIAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'whose',
+            'gloss': 'WHOM',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'father',
+            'gloss': 'PAPA',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'doctor',
+            'gloss': 'DOCTOR',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'boy',
+            'gloss': 'BOY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'came',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The cats are sleeping.': list([
+      dict({
+        'english': 'The cats are sleeping.',
+        'gloss': 'CAT SLEEP',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'cats',
+            'gloss': 'CAT',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'sleeping',
+            'gloss': 'SLEEP',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The food was eaten by the boy.': list([
+      dict({
+        'english': 'The food was eaten by the boy.',
+        'gloss': 'BEFORE BOY FOOD EAT',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PASSIVE-TO-ACTIVE',
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'boy',
+            'gloss': 'BOY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'food',
+            'gloss': 'FOOD',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'eaten',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The girl reads a book.': list([
+      dict({
+        'english': 'The girl reads a book.',
+        'gloss': 'GIRL BOOK READ',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'girl',
+            'gloss': 'GIRL',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'reads',
+            'gloss': 'READ',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The house is big and the garden is small.': list([
+      dict({
+        'english': 'The house is big and the garden is small.',
+        'gloss': 'HOUSE BIG GARDEN SMALL',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'house',
+            'gloss': 'HOUSE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'big',
+            'gloss': 'BIG',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'garden',
+            'gloss': 'GARDEN',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'small',
+            'gloss': 'SMALL',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The man who came is my brother.': list([
+      dict({
+        'english': 'The man who came is my brother.',
+        'gloss': 'BEFORE MAN COME MAN IX-1 BROTHER',
+        'lexicon_coverage': 0.25,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'came',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'brother',
+            'gloss': 'BROTHER',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'The man whom I know is the doctor.': list([
+      dict({
+        'english': 'The man whom I know is the doctor.',
+        'gloss': 'MAN IX-1 KNOW MAN DOCTOR',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'know',
+            'gloss': 'KNOW',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'doctor',
+            'gloss': 'DOCTOR',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The old man and the young woman came.': list([
+      dict({
+        'english': 'The old man and the young woman came.',
+        'gloss': 'BEFORE OLD-MAN YOUNG WOMAN COME',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'old man',
+            'gloss': 'OLD-MAN',
+            'source': 'mwe',
+          }),
+          dict({
+            'english': 'young',
+            'gloss': 'YOUNG',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'woman',
+            'gloss': 'WOMAN',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'came',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The old man came.': list([
+      dict({
+        'english': 'The old man came.',
+        'gloss': 'BEFORE OLD-MAN COME',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'old man',
+            'gloss': 'OLD-MAN',
+            'source': 'mwe',
+          }),
+          dict({
+            'english': 'came',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The tea cup is on the table.': list([
+      dict({
+        'english': 'The tea cup is on the table.',
+        'gloss': 'TEA CUP TABLE',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'tea',
+            'gloss': 'TEA',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'cup',
+            'gloss': 'CUP',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'table',
+            'gloss': 'TABLE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The very tall man came.': list([
+      dict({
+        'english': 'The very tall man came.',
+        'gloss': 'BEFORE VERY TALL MAN COME',
+        'lexicon_coverage': 0.25,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'very',
+            'gloss': 'VERY',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'tall',
+            'gloss': 'TALL',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'came',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'The woman who lives here is kind.': list([
+      dict({
+        'english': 'The woman who lives here is kind.',
+        'gloss': 'WOMAN HERE LIVE WOMAN KIND',
+        'lexicon_coverage': 0.4,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'woman',
+            'gloss': 'WOMAN',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'here',
+            'gloss': 'HERE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'lives',
+            'gloss': 'LIVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'woman',
+            'gloss': 'WOMAN',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'kind',
+            'gloss': 'KIND',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'There are three cats in the garden.': list([
+      dict({
+        'english': 'There are three cats in the garden.',
+        'gloss': 'GARDEN CAT THREE EXIST',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-EXISTENTIAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'garden',
+            'gloss': 'GARDEN',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'cats',
+            'gloss': 'CAT',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'three',
+            'gloss': 'THREE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'EXIST',
+            'source': 'R-EXISTENTIAL',
+          }),
+        ]),
+      }),
+    ]),
+    'There is a book on the table.': list([
+      dict({
+        'english': 'There is a book on the table.',
+        'gloss': 'TABLE BOOK EXIST',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-EXISTENTIAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'table',
+            'gloss': 'TABLE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'EXIST',
+            'source': 'R-EXISTENTIAL',
+          }),
+        ]),
+      }),
+    ]),
+    'There is a book.': list([
+      dict({
+        'english': 'There is a book.',
+        'gloss': 'BOOK EXIST',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-EXISTENTIAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'EXIST',
+            'source': 'R-EXISTENTIAL',
+          }),
+        ]),
+      }),
+    ]),
+    'There is no water.': list([
+      dict({
+        'english': 'There is no water.',
+        'gloss': 'WATER [neg NOT]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-NEG-EXISTENTIAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'water',
+            'gloss': 'WATER',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-EXISTENTIAL',
+          }),
+        ]),
+      }),
+    ]),
+    'They had left.': list([
+      dict({
+        'english': 'They had left.',
+        'gloss': 'BEFORE IX-PL LEAVE COMPLETE',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+          'R-COMPLETIVE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-PL',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'left',
+            'gloss': 'LEAVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'COMPLETE',
+            'source': 'R-COMPLETIVE-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'They have not come.': list([
+      dict({
+        'english': 'They have not come.',
+        'gloss': 'IX-PL [neg COME COMPLETE NOT]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-COMPLETIVE-FINAL',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-PL',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'come',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'COMPLETE',
+            'source': 'R-COMPLETIVE-FINAL',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'To whom did you give the book?': list([
+      dict({
+        'english': 'To whom did you give the book?',
+        'gloss': '[q BEFORE IX-2 TO BOOK GIVE]',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-POLAR-NMM',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'To',
+            'gloss': 'TO',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'give',
+            'gloss': 'GIVE',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'Two boys came.': list([
+      dict({
+        'english': 'Two boys came.',
+        'gloss': 'BEFORE BOY TWO COME',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'boys',
+            'gloss': 'BOY',
+            'source': 'lemma',
+          }),
+          dict({
+            'english': 'Two',
+            'gloss': 'TWO',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'came',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'Unless you study, you will fail.': list([
+      dict({
+        'english': 'Unless you study, you will fail.',
+        'gloss': '[cond IX-2 [neg STUDY NOT]] LATER IX-2 FAIL',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-CONDITIONAL-NMM',
+          'R-INDEX-PRONOUN',
+          'R-NEG-FINAL',
+          'R-TIME-INITIAL',
+          'R-FUTURE-LATER',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'study',
+            'gloss': 'STUDY',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'LATER',
+            'source': 'R-FUTURE-LATER',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'fail',
+            'gloss': 'FAIL',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'We stayed home because it rained.': list([
+      dict({
+        'english': 'We stayed home because it rained.',
+        'gloss': 'BEFORE IX-1-PL HOUSE STAY RAIN',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-LOCATION-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+          'R-WEATHER-IT-DROPPED',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1-PL',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'home',
+            'gloss': 'HOUSE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'stayed',
+            'gloss': 'STAY',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'rained',
+            'gloss': 'RAIN',
+            'source': 'exact',
+          }),
+        ]),
+      }),
+    ]),
+    'We will meet tomorrow.': list([
+      dict({
+        'english': 'We will meet tomorrow.',
+        'gloss': 'TOMORROW IX-1-PL MEET',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'tomorrow',
+            'gloss': 'TOMORROW',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1-PL',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'meet',
+            'gloss': 'MEET',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'What do you want?': list([
+      dict({
+        'english': 'What do you want?',
+        'gloss': 'IX-2 [whq WANT G-WH]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'want',
+            'gloss': 'WANT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'What is your name?': list([
+      dict({
+        'english': 'What is your name?',
+        'gloss': '[whq IX-2 NAME G-WH]',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-WH-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'name',
+            'gloss': 'NAME',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'When I arrived, he left.': list([
+      dict({
+        'english': 'When I arrived, he left.',
+        'gloss': 'BEFORE IX-1 ARRIVE IX-3 LEAVE',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'arrived',
+            'gloss': 'ARRIVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'left',
+            'gloss': 'LEAVE',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'When will you come?': list([
+      dict({
+        'english': 'When will you come?',
+        'gloss': 'LATER IX-2 [whq COME TIME+G-WH]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-FUTURE-LATER',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'LATER',
+            'source': 'R-FUTURE-LATER',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'come',
+            'gloss': 'COME',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'TIME+G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Where do you live?': list([
+      dict({
+        'english': 'Where do you live?',
+        'gloss': 'IX-2 [whq LIVE G-WH]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'live',
+            'gloss': 'LIVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Where is the school?': list([
+      dict({
+        'english': 'Where is the school?',
+        'gloss': '[whq SCHOOL G-WH]',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-WH-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'school',
+            'gloss': 'SCHOOL',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Which book do you want?': list([
+      dict({
+        'english': 'Which book do you want?',
+        'gloss': 'IX-2 BOOK [whq WANT G-WH]',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'want',
+            'gloss': 'WANT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Who are you?': list([
+      dict({
+        'english': 'Who are you?',
+        'gloss': '[whq IX-2 FACE+G-WH]',
+        'lexicon_coverage': None,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-WH-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'FACE+G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Who ate the food?': list([
+      dict({
+        'english': 'Who ate the food?',
+        'gloss': 'BEFORE FOOD [whq EAT FACE+G-WH]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'food',
+            'gloss': 'FOOD',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'ate',
+            'gloss': 'EAT',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'FACE+G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Who did you give the book to?': list([
+      dict({
+        'english': 'Who did you give the book to?',
+        'gloss': 'BEFORE IX-2 TO BOOK [whq GIVE FACE+G-WH]',
+        'lexicon_coverage': 0.667,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'to',
+            'gloss': 'TO',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'give',
+            'gloss': 'GIVE',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'FACE+G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Whose book is this?': list([
+      dict({
+        'english': 'Whose book is this?',
+        'gloss': '[whq BOOK IT G-WH]',
+        'lexicon_coverage': 1.0,
+        'rules': list([
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'book',
+            'gloss': 'BOOK',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'this',
+            'gloss': 'IT',
+            'source': 'exact',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Why did he leave?': list([
+      dict({
+        'english': 'Why did he leave?',
+        'gloss': 'BEFORE IX-3 [whq LEAVE G-WH]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-PAST-BEFORE',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'IX-3',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'leave',
+            'gloss': 'LEAVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Why did the man come back?': list([
+      dict({
+        'english': 'Why did the man come back?',
+        'gloss': 'BEFORE MAN [whq RETURN G-WH]',
+        'lexicon_coverage': 0.5,
+        'rules': list([
+          'R-TIME-INITIAL',
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-PAST-BEFORE',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'BEFORE',
+            'source': 'R-PAST-BEFORE',
+          }),
+          dict({
+            'english': 'man',
+            'gloss': 'MAN',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'come back',
+            'gloss': 'RETURN',
+            'source': 'phrasal',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'With whom do you live?': list([
+      dict({
+        'english': 'With whom do you live?',
+        'gloss': 'IX-2 [whq LIVE FACE+G-WH]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-WH-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'live',
+            'gloss': 'LIVE',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'FACE+G-WH',
+            'source': 'R-WH-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'Yes, I understand.': list([
+      dict({
+        'english': 'Yes, I understand.',
+        'gloss': 'IX-1 YES UNDERSTAND',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-MODIFIER-BEFORE-HEAD',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'Yes',
+            'gloss': 'YES',
+            'source': 'oov',
+          }),
+          dict({
+            'english': 'understand',
+            'gloss': 'UNDERSTAND',
+            'source': 'oov',
+          }),
+        ]),
+      }),
+    ]),
+    'You must not go.': list([
+      dict({
+        'english': 'You must not go.',
+        'gloss': 'IX-2 [neg GO MUST NOT]',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-MODAL-FINAL',
+          'R-NEG-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'go',
+            'gloss': 'GO',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'MUST',
+            'source': 'R-MODAL-FINAL',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'NOT',
+            'source': 'R-NEG-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+    'You should study.': list([
+      dict({
+        'english': 'You should study.',
+        'gloss': 'IX-2 STUDY MUST',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+          'R-MODAL-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-2',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'study',
+            'gloss': 'STUDY',
+            'source': 'oov',
+          }),
+          dict({
+            'english': None,
+            'gloss': 'MUST',
+            'source': 'R-MODAL-FINAL',
+          }),
+        ]),
+      }),
+    ]),
+  })
+# ---
+# name: test_golden_traces_fingerspell
+  dict({
+    'Ali eats a mango in Karachi.': list([
+      dict({
+        'english': 'Ali eats a mango in Karachi.',
+        'gloss': 'A*L*I K*A*R*A*C*H*I MANGO E*A*T*S',
+        'lexicon_coverage': 0.25,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+        ]),
+        'tokens': list([
+          dict({
+            'english': 'Ali',
+            'gloss': 'A*L*I',
+            'source': 'fingerspell',
+          }),
+          dict({
+            'english': 'Karachi',
+            'gloss': 'K*A*R*A*C*H*I',
+            'source': 'fingerspell',
+          }),
+          dict({
+            'english': 'mango',
+            'gloss': 'MANGO',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'eats',
+            'gloss': 'E*A*T*S',
+            'source': 'fingerspell',
+          }),
+        ]),
+      }),
+    ]),
+    'Hello, my name is Ali.': list([
+      dict({
+        'english': 'Hello, my name is Ali.',
+        'gloss': 'IX-1 NAME H*E*L*L*O A*L*I',
+        'lexicon_coverage': 0.333,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-MODIFIER-BEFORE-HEAD',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'name',
+            'gloss': 'NAME',
+            'source': 'exact',
+          }),
+          dict({
+            'english': 'Hello',
+            'gloss': 'H*E*L*L*O',
+            'source': 'fingerspell',
+          }),
+          dict({
+            'english': 'Ali',
+            'gloss': 'A*L*I',
+            'source': 'fingerspell',
+          }),
+        ]),
+      }),
+    ]),
+    'I swim.': list([
+      dict({
+        'english': 'I swim.',
+        'gloss': 'IX-1 S*W*I*M',
+        'lexicon_coverage': 0.0,
+        'rules': list([
+          'R-PARTICIPANTS-BEFORE-PREDICATE',
+          'R-PREDICATE-FINAL',
+          'R-INDEX-PRONOUN',
+        ]),
+        'tokens': list([
+          dict({
+            'english': None,
+            'gloss': 'IX-1',
+            'source': 'R-INDEX-PRONOUN',
+          }),
+          dict({
+            'english': 'swim',
+            'gloss': 'S*W*I*M',
+            'source': 'fingerspell',
+          }),
+        ]),
+      }),
+    ]),
+  })
+# ---

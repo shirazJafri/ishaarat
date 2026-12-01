@@ -12,8 +12,8 @@ import spacy
 from spacy.language import Language
 
 from .grammar import Grammar, default_grammar
-from .lexicon import Lexicon, OovPolicy, default_lexicon
-from .linearize import RESOLVED_BY_LEXICON, ClauseGloss, Linearizer
+from .lexicon import RESOLVED_BY_LEXICON, Lexicon, OovPolicy, default_lexicon
+from .linearize import ClauseGloss, Linearizer
 from .parse import Analyzer
 
 SPACY_MODEL = "en_core_web_sm"
@@ -72,12 +72,7 @@ class Translator:
         for sent in doc.sents:
             if not any(t.is_alpha or t.like_num for t in sent):
                 continue
-            frame_tense: str | None = None
-            clauses: list[ClauseGloss] = []
-            for clause in self.analyzer.sentence(sent):
-                clauses.append(self.linearizer.clause(clause, oov=oov, frame_tense=frame_tense))
-                if clause.role in ("main", "adverbial", "relative"):
-                    frame_tense = clause.tense
+            clauses = self.linearizer.sentence(self.analyzer.sentence(sent), oov=oov)
             gloss = " ".join(r for r in (c.render() for c in clauses) if r)
             sentences.append(SentenceResult(sent.text, gloss, clauses))
         return GlossResult(SENTENCE_SEPARATOR.join(s.gloss for s in sentences), sentences)

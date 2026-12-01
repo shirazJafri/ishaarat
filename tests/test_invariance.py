@@ -12,10 +12,13 @@ def test_adding_not_adds_clause_final_neg_and_headshake(gloss):
     assert gloss("I do not like tea.") == "IX-1 TEA [neg LIKE NOT]"
 
 
-@pytest.mark.parametrize(("a", "b"), [("yesterday", "YESTERDAY"), ("tomorrow", "TOMORROW")])
-def test_time_word_only_changes_the_time_sign(gloss, a, b):
-    out = gloss(f"She went home {a}." if a == "yesterday" else f"She will go home {a}.")
-    assert out.split()[0] == b
+@pytest.mark.parametrize(
+    ("text", "time_sign"),
+    [("She went home yesterday.", "YESTERDAY"), ("She will go home tomorrow.", "TOMORROW")],
+)
+def test_time_word_only_changes_the_time_sign(gloss, text, time_sign):
+    out = gloss(text)
+    assert out.split()[0] == time_sign
     assert out.split()[1:] == ["IX-3", "HOUSE", "GO"]
 
 
@@ -52,3 +55,9 @@ def test_output_is_deterministic(translator):
 def test_oov_fingerspell_policy(gloss):
     assert gloss("I swim.", oov="fingerspell") == "IX-1 S*W*I*M"
     assert gloss("I swim.") == "IX-1 SWIM"
+
+
+def test_nested_clauses_keep_their_content(gloss):
+    # Clauses inside a complement are emitted as their own clauses around the matrix.
+    assert gloss("She said that the man who left is tall.") == "BEFORE MAN LEAVE IX-3 MAN TALL SAY"
+    assert gloss("He thinks that it rained because I left.") == "IX-3 RAIN THINK BEFORE IX-1 LEAVE"

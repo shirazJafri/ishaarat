@@ -66,16 +66,22 @@ class Cited(_Strict):
 
 
 class SignRule(_Strict):
-    sign: str | None = None
-    rule: str | None = None
-    source: str | None = None
-    confidence: Confidence | None = None
+    sign: str
+    rule: str
+    source: str
+    confidence: Confidence
 
 
-class Tense(_Strict):
+class Unmarked(_Strict):
+    """A category PSL leaves unmarked (e.g. present tense)."""
+
+    sign: None = None
+
+
+class TenseRules(_Strict):
     past: SignRule
     future: SignRule
-    present: SignRule
+    present: Unmarked
     duration_ago: SignRule
     duration_in: SignRule
 
@@ -134,7 +140,7 @@ class Grammar(_Strict):
     particle_order: ParticleOrder
     np_order: NpOrder
     plural_marking: Cited
-    tense: Tense
+    tense: TenseRules
     completive: SignRule
     progressive: Cited
     negation: Negation
